@@ -9,7 +9,7 @@ REPO = Path(__file__).resolve().parents[2]
 
 class DocumentationLinksTests(unittest.TestCase):
     def test_relative_document_links_resolve(self):
-        documents = [REPO / 'AGENTS.md', *sorted((REPO / 'docs').rglob('*.md')),
+        documents = [REPO / 'CLAUDE.md', *sorted((REPO / 'docs').rglob('*.md')),
                      REPO / 'src/client/public/textures/terrain/ASSETS.md']
         for document in documents:
             for target in re.findall(r'\]\(([^\s)]+)\)', document.read_text()):

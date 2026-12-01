@@ -1,4 +1,6 @@
-# Agent Instructions — Procedural World Generator
+# CLAUDE.md — Procedural World Generator
+
+This file provides guidance to Claude Code (claude.ai/code) when working in this repository.
 
 ## Project Context
 

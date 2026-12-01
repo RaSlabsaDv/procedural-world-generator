@@ -483,3 +483,6 @@ $RECYCLE.BIN/
 
 # Generated WASM publish assets copied into the Angular public directory
 src/client/public/wasm/
+
+# Private coursework guide, measurements and report drafts (never publish)
+/local-coursework/
