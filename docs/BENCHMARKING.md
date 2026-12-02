@@ -674,3 +674,37 @@ has at most two color batches, no shadow caster and no frame-loop allocation. Ou
 and scratch are reported separately from Core computeMs. Node setup wall time is a
 smoke observation affected by JIT/host load, not browser GPU completion or a controlled
 Local/Remote comparison. See the specification for worst-case bounds and limits.
+
+## Automated collection
+
+`scripts/race-campaign.cjs` drives the unchanged Architecture Race UI in a published
+production build for every series in a frozen JSON plan (`sessionId`, `pairs`,
+`cooldownSeconds`, `series[]` of `caseId`, `width`, `height`, `iterations`, `seed`,
+`network`). It resets parameters to defaults, applies the case inputs, runs the
+existing sequential runner and saves the original JSON/CSV exports unmodified. It
+computes no statistics and does not change measurement boundaries.
+
+Network profiles are applied with Chrome DevTools Protocol
+`Network.emulateNetworkConditions` to the page **and the service-worker target**.
+The Angular service worker performs the actual `POST /api/v1/terrains` fetch, so
+page-only emulation leaves Remote requests unrestricted (verified: 1.54 MB response,
+40 ms page-throttled versus 6421 ms with the service worker throttled at 2 Mbit/s,
+250 ms). Configured profiles: N0 unrestricted; N1 100 ms latency, 10000/2000 kbit/s
+down/up; N2 250 ms, 2000/500 kbit/s. These are emulations, not measured RTT.
+
+Per series the script records a sidecar `conditions/<experimentId>.json` with start/
+end UTC, load average, power/governor state, service-worker target stability, page
+errors and Playwright resource timings for the service-worker fetch. A throttled
+series is flagged when the fastest observed fetch is shorter than the configured
+latency. Those fetch timings describe only the network leg; they are neither
+`computeMs`/`requestMs` nor pure network latency. Session environment (CPU, RAM, OS,
+browser, .NET, Git state) is written once as `conditions/environment-<session>.json`.
+
+```sh
+PWG_PLAYWRIGHT_MODULE=/abs/path/playwright-core \
+PWG_BROWSER_EXECUTABLE=/abs/path/chromium \
+node scripts/race-campaign.cjs plan.json local-coursework/<session>
+```
+
+Run it only against a matching publication with the API restarted from it. Headless
+Chromium keeps the page visible to the app; rendering stays paused by the runner.
