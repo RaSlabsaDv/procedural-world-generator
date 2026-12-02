@@ -708,3 +708,22 @@ node scripts/race-campaign.cjs plan.json local-coursework/<session>
 
 Run it only against a matching publication with the API restarted from it. Headless
 Chromium keeps the page visible to the app; rendering stays paused by the runner.
+
+## Startup, offline and analysis scripts
+
+`scripts/startup-offline-evidence.cjs startup <dir> [n]` starts its own API process
+from `artifacts/app` (port `PWG_EVIDENCE_PORT`, default 8081) and records C1 (fresh
+browser context: no HTTP/SW cache), C2 (cached persistent profile, new browser process)
+and C3 (API process restart, readiness probed with the static index, never the
+generation endpoint). It keeps the app's displayed `computeMs`/`requestMs`, loader
+`initMs`/`runtimeMs`, external navigation-to-offline-ready time and bytes fetched from
+the network (service-worker-served responses excluded). `offline <dir>` performs the
+section 8 procedure with the API process actually stopped and browser networking
+disabled, saving a step table and screenshots.
+
+`python3 scripts/analyze-campaign.py <session> <out> [--startup f] [--offline f]`
+reads the original exports, includes only measured successful calls of eligible
+experiments and eligible compared pairs, and writes CSV/Markdown tables and figures.
+Quartiles follow the app rule. Paired ratios are medians of per-pair ratios. The
+computation-share figure splits one real median-request call rather than stacking
+independently computed medians. Neither script changes exports or app behavior.
