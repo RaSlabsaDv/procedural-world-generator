@@ -19,6 +19,25 @@ import numpy as np
 
 LOCAL, REMOTE = "#2a78d6", "#eb6834"  # validated categorical slots 1-2 (light surface)
 INK, MUTED, GRID, SURFACE = "#1f1f1e", "#5f5e58", "#e4e3de", "#fcfcfb"
+LABELS = {
+    "en": dict(local="Local", remote="Remote", localWasm="Local (WASM)", remoteServer="Remote (server)",
+               sizeAxis="Map size (cells, log scale)", computeAxis="Core computation, s (log scale)",
+               requestAxisLog="Request to data ready, s (log scale)", requestAxis="Request to data ready, s",
+               iterAxis="Erosion iterations", ratioAxis="Remote / Local request time (paired median)",
+               shareAxis="Share of request time, % (solid: Core computation · hatched: combined overhead)",
+               shareOf="{share}% of {total} s", above="above 1: Local faster", below="below 1: Remote faster",
+               f2="Core computation time vs map size (32 erosion iterations)", f3="Time until usable data vs map size",
+               f4="Time until usable data vs erosion work (128² map)",
+               f5="Core computation share of one median-request call (32 iterations)", f6="Paired latency ratio vs map size"),
+    # Ukrainian report figures carry their title in the document caption, not in the image.
+    "uk": dict(local="Local", remote="Remote", localWasm="Local (WASM)", remoteServer="Remote (сервер)",
+               sizeAxis="Розмір карти, клітинок (логарифмічна шкала)", computeAxis="Час обчислення ядра, с (лог. шкала)",
+               requestAxisLog="Час до готових даних, с (лог. шкала)", requestAxis="Час до готових даних, с",
+               iterAxis="Кількість ітерацій ерозії", ratioAxis="Remote / Local, час запиту (медіана пар)",
+               shareAxis="Частка часу запиту, %  (суцільна — ядро, штрихована — накладні витрати)",
+               shareOf="{share} % від {total} с", above="вище 1: швидший Local", below="нижче 1: швидший Remote",
+               f2="", f3="", f4="", f5="", f6=""),
+}
 SIZE_CASES = ["S64", "S128", "S256", "S512"]
 ITER_CASES = ["I0", "S128", "I64"]  # S128 is the shared 128x128, 32-iteration point
 
@@ -74,6 +93,7 @@ def main():
     ap.add_argument("out")
     ap.add_argument("--startup")
     ap.add_argument("--offline")
+    ap.add_argument("--lang", choices=["en", "uk"], default="en", help="figure label language")
     args = ap.parse_args()
     session, out = Path(args.session), Path(args.out)
     (out / "figures").mkdir(parents=True, exist_ok=True)
@@ -160,6 +180,8 @@ def main():
         "legend.frameon": False,
     })
     seed = 42
+    T = LABELS[args.lang]
+    dec = (lambda v, d: f"{v:.{d}f}".replace(".", ",")) if args.lang == "uk" else (lambda v, d: f"{v:.{d}f}")
 
     def save(fig, name):
         fig.tight_layout()
@@ -184,29 +206,27 @@ def main():
 
     # F2: Core computation vs map size.
     fig, ax = plt.subplots(figsize=(7, 4.2))
-    for mode, color, label in (("local", LOCAL, "Local (WASM)"), ("remote", REMOTE, "Remote (server)")):
+    for mode, color, label in (("local", LOCAL, T["localWasm"]), ("remote", REMOTE, T["remoteServer"])):
         line(ax, *series(SIZE_CASES, "N0", mode, "computeMs", "cells"), color, label)
-    ax.set(xscale="log", yscale="log", xlabel="Map size (cells, log scale)", ylabel="Core computation, s (log scale)",
-           title="Core computation time vs map size (32 erosion iterations)")
+    ax.set(xscale="log", yscale="log", xlabel=T["sizeAxis"], ylabel=T["computeAxis"], title=T["f2"])
     ax.set_xticks(*size_ticks); ax.legend(loc="upper left"); ax.set_xlim(right=512 ** 2 * 2.2)
     save(fig, "f2-compute-vs-size")
 
     # F3: Request time vs size; Local plus Remote under N0 and N1.
     fig, ax = plt.subplots(figsize=(7, 4.2))
-    line(ax, *series(SIZE_CASES, "N0", "local", "requestMs", "cells"), LOCAL, "Local")
-    line(ax, *series(SIZE_CASES, "N0", "remote", "requestMs", "cells"), REMOTE, "Remote · N0")
-    line(ax, *series(SIZE_CASES, "N1", "remote", "requestMs", "cells"), REMOTE, "Remote · N1", dashed=True)
-    ax.set(xscale="log", yscale="log", xlabel="Map size (cells, log scale)", ylabel="Request to data ready, s (log scale)",
-           title="Time until usable data vs map size")
+    line(ax, *series(SIZE_CASES, "N0", "local", "requestMs", "cells"), LOCAL, T["local"])
+    line(ax, *series(SIZE_CASES, "N0", "remote", "requestMs", "cells"), REMOTE, T["remote"] + " · N0")
+    line(ax, *series(SIZE_CASES, "N1", "remote", "requestMs", "cells"), REMOTE, T["remote"] + " · N1", dashed=True)
+    ax.set(xscale="log", yscale="log", xlabel=T["sizeAxis"], ylabel=T["requestAxisLog"], title=T["f3"])
     ax.set_xticks(*size_ticks); ax.legend(loc="upper left"); ax.set_xlim(right=512 ** 2 * 2.6)
     save(fig, "f3-request-vs-size")
 
     # F4: Iteration axis at 128².
     fig, ax = plt.subplots(figsize=(7, 4.2))
-    line(ax, *series(ITER_CASES, "N0", "local", "requestMs", "iter"), LOCAL, "Local")
-    line(ax, *series(ITER_CASES, "N0", "remote", "requestMs", "iter"), REMOTE, "Remote · N0")
-    line(ax, *series(ITER_CASES, "N1", "remote", "requestMs", "iter"), REMOTE, "Remote · N1", dashed=True)
-    ax.set(xlabel="Erosion iterations", ylabel="Request to data ready, s", title="Time until usable data vs erosion work (128² map)")
+    line(ax, *series(ITER_CASES, "N0", "local", "requestMs", "iter"), LOCAL, T["local"])
+    line(ax, *series(ITER_CASES, "N0", "remote", "requestMs", "iter"), REMOTE, T["remote"] + " · N0")
+    line(ax, *series(ITER_CASES, "N1", "remote", "requestMs", "iter"), REMOTE, T["remote"] + " · N1", dashed=True)
+    ax.set(xlabel=T["iterAxis"], ylabel=T["requestAxis"], title=T["f4"])
     ax.set_xticks([0, 32, 64]); ax.set_ylim(0, 1.6); ax.set_xlim(-4, 80); ax.legend(loc="center right", bbox_to_anchor=(1, 0.45))
     save(fig, "f4-request-vs-iterations")
 
@@ -220,20 +240,19 @@ def main():
 
     rows5 = []
     for case in SIZE_CASES:
-        for label, net, mode, color in (("Local", "N0", "local", LOCAL), ("Remote · N0", "N0", "remote", REMOTE),
-                                        ("Remote · N1", "N1", "remote", REMOTE)):
+        for label, net, mode, color in ((T["local"], "N0", "local", LOCAL), (T["remote"] + " · N0", "N0", "remote", REMOTE),
+                                        (T["remote"] + " · N1", "N1", "remote", REMOTE)):
             c, r = median_trial(case, net, mode)
             rows5.append((f"{sizes[case][0]}²  {label}", c / r * 100, color, r))
-    fig, ax = plt.subplots(figsize=(7, 5.2))
+    fig, ax = plt.subplots(figsize=(7.6, 5.2))
     y = np.arange(len(rows5))[::-1] + np.repeat(np.arange(len(SIZE_CASES))[::-1] * 0.6, 3)
     for yi, (label, share, color, total) in zip(y, rows5):
         ax.barh(yi, share, color=color, height=0.8, edgecolor=SURFACE, linewidth=2)
         ax.barh(yi, 100 - share, left=share, color=color, alpha=0.25, hatch="//", height=0.8, edgecolor=SURFACE, linewidth=2)
-        ax.text(101.5, yi, f"{share:.0f}% of {total / 1000:.2f} s", va="center", fontsize=8.5, color=INK)
+        ax.text(101.5, yi, T["shareOf"].format(share=f"{share:.0f}", total=dec(total / 1000, 2)), va="center", fontsize=8.5, color=INK)
     ax.set_yticks(y, [r[0] for r in rows5], fontsize=8.5)
     ax.set_xlim(0, 125); ax.set_xticks([0, 25, 50, 75, 100])
-    ax.set(xlabel="Share of request time, % (solid: Core computation · hatched: combined overhead)",
-           title="Core computation share of one median-request call (32 iterations)")
+    ax.set(xlabel=T["shareAxis"], title=T["f5"])
     ax.grid(axis="y", visible=False)
     save(fig, "f5-compute-share")
 
@@ -246,10 +265,9 @@ def main():
             xs.append(sizes[c][0] ** 2); med.append(r["median"]); lo.append(r["median"] - r["q1"]); hi.append(r["q3"] - r["median"])
         line(ax, np.array(xs), np.array(med), np.array([lo, hi]), INK if not dashed else MUTED, f"{net}", dashed)
     ax.axhline(1, color=MUTED, lw=1)
-    ax.text(64 ** 2, 1.06, "above 1: Local faster", color=MUTED, fontsize=9)
-    ax.text(64 ** 2, 0.85, "below 1: Remote faster", color=MUTED, fontsize=9, va="top")
-    ax.set(xscale="log", yscale="log", xlabel="Map size (cells, log scale)", ylabel="Remote / Local request time (paired median)",
-           title="Paired latency ratio vs map size")
+    ax.text(64 ** 2, 1.06, T["above"], color=MUTED, fontsize=9)
+    ax.text(64 ** 2, 0.85, T["below"], color=MUTED, fontsize=9, va="top")
+    ax.set(xscale="log", yscale="log", xlabel=T["sizeAxis"], ylabel=T["ratioAxis"], title=T["f6"])
     ax.set_xticks(*size_ticks); ax.set_xlim(right=512 ** 2 * 1.8); ax.legend(loc="center left", bbox_to_anchor=(0, 0.42))
     save(fig, "f6-paired-ratio")
 
