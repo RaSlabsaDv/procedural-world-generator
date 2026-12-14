@@ -1,0 +1,200 @@
+{
+ "sessionId": "S1",
+ "pairs": 20,
+ "cooldownSeconds": 30,
+ "note": "Frozen 2026-12-02 from pilot. S128 (128x128, 32 it) is the shared point of the size and iteration axes.",
+ "series": [
+  {
+   "caseId": "S64",
+   "width": 64,
+   "height": 64,
+   "iterations": 32,
+   "seed": 42,
+   "network": "N0"
+  },
+  {
+   "caseId": "S128",
+   "width": 128,
+   "height": 128,
+   "iterations": 32,
+   "seed": 42,
+   "network": "N0"
+  },
+  {
+   "caseId": "S256",
+   "width": 256,
+   "height": 256,
+   "iterations": 32,
+   "seed": 42,
+   "network": "N0"
+  },
+  {
+   "caseId": "S512",
+   "width": 512,
+   "height": 512,
+   "iterations": 32,
+   "seed": 42,
+   "network": "N0"
+  },
+  {
+   "caseId": "I0",
+   "width": 128,
+   "height": 128,
+   "iterations": 0,
+   "seed": 42,
+   "network": "N0"
+  },
+  {
+   "caseId": "I64",
+   "width": 128,
+   "height": 128,
+   "iterations": 64,
+   "seed": 42,
+   "network": "N0"
+  },
+  {
+   "caseId": "S64",
+   "width": 64,
+   "height": 64,
+   "iterations": 32,
+   "seed": 42,
+   "network": "N1"
+  },
+  {
+   "caseId": "S128",
+   "width": 128,
+   "height": 128,
+   "iterations": 32,
+   "seed": 42,
+   "network": "N1"
+  },
+  {
+   "caseId": "S256",
+   "width": 256,
+   "height": 256,
+   "iterations": 32,
+   "seed": 42,
+   "network": "N1"
+  },
+  {
+   "caseId": "S512",
+   "width": 512,
+   "height": 512,
+   "iterations": 32,
+   "seed": 42,
+   "network": "N1"
+  },
+  {
+   "caseId": "I0",
+   "width": 128,
+   "height": 128,
+   "iterations": 0,
+   "seed": 42,
+   "network": "N1"
+  },
+  {
+   "caseId": "I64",
+   "width": 128,
+   "height": 128,
+   "iterations": 64,
+   "seed": 42,
+   "network": "N1"
+  },
+  {
+   "caseId": "I64",
+   "width": 128,
+   "height": 128,
+   "iterations": 64,
+   "seed": -778,
+   "network": "N1"
+  },
+  {
+   "caseId": "I0",
+   "width": 128,
+   "height": 128,
+   "iterations": 0,
+   "seed": -778,
+   "network": "N1"
+  },
+  {
+   "caseId": "S512",
+   "width": 512,
+   "height": 512,
+   "iterations": 32,
+   "seed": -778,
+   "network": "N1"
+  },
+  {
+   "caseId": "S256",
+   "width": 256,
+   "height": 256,
+   "iterations": 32,
+   "seed": -778,
+   "network": "N1"
+  },
+  {
+   "caseId": "S128",
+   "width": 128,
+   "height": 128,
+   "iterations": 32,
+   "seed": -778,
+   "network": "N1"
+  },
+  {
+   "caseId": "S64",
+   "width": 64,
+   "height": 64,
+   "iterations": 32,
+   "seed": -778,
+   "network": "N1"
+  },
+  {
+   "caseId": "I64",
+   "width": 128,
+   "height": 128,
+   "iterations": 64,
+   "seed": -778,
+   "network": "N0"
+  },
+  {
+   "caseId": "I0",
+   "width": 128,
+   "height": 128,
+   "iterations": 0,
+   "seed": -778,
+   "network": "N0"
+  },
+  {
+   "caseId": "S512",
+   "width": 512,
+   "height": 512,
+   "iterations": 32,
+   "seed": -778,
+   "network": "N0"
+  },
+  {
+   "caseId": "S256",
+   "width": 256,
+   "height": 256,
+   "iterations": 32,
+   "seed": -778,
+   "network": "N0"
+  },
+  {
+   "caseId": "S128",
+   "width": 128,
+   "height": 128,
+   "iterations": 32,
+   "seed": -778,
+   "network": "N0"
+  },
+  {
+   "caseId": "S64",
+   "width": 64,
+   "height": 64,
+   "iterations": 32,
+   "seed": -778,
+   "network": "N0"
+  }
+ ]
+}

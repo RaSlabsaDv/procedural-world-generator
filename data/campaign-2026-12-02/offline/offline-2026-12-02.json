@@ -1,0 +1,177 @@
+{
+  "mode": "offline",
+  "recordedUtc": "2026-12-02T14:58:17.654Z",
+  "gitHead": "ccc0dc072b3a640886236d7f1a41435440dd37f2",
+  "base": "http://127.0.0.1:8081",
+  "cpu": "AMD Ryzen 5 5500H with Radeon Graphics",
+  "os": "Linux 6.18.62",
+  "browser": "157.0.8103.38",
+  "steps": [
+    {
+      "step": "1-online-prepare",
+      "utc": "2026-12-02T14:58:18.167Z",
+      "detail": {
+        "gotoToReadyMs": 2484.679913,
+        "navigation": {
+          "domContentLoadedMs": 121.40000000037253,
+          "loadEventEndMs": 153
+        },
+        "runtime": {
+          "initCount": 1,
+          "initMs": 150.09999999962747,
+          "runtimeMs": 137.90000000037253,
+          "execution": "worker",
+          "protocol": "worker-rpc-v1"
+        },
+        "local": {
+          "mode": "local",
+          "seed": 100,
+          "computeMs": 799.6,
+          "requestMs": 1160.6,
+          "clickToStatusCompleteMs": 1233.7956410000002,
+          "coreBuildId": "git:ccc0dc072b3a"
+        },
+        "remote": {
+          "mode": "remote",
+          "seed": 101,
+          "computeMs": 168.97,
+          "requestMs": 366.5,
+          "clickToStatusCompleteMs": 3141.002643,
+          "coreBuildId": "git:ccc0dc072b3a"
+        }
+      },
+      "pass": true,
+      "screenshot": "screenshots/1-1-online-prepare.png"
+    },
+    {
+      "step": "2-cache-inventory",
+      "utc": "2026-12-02T14:59:06.263Z",
+      "detail": {
+        "caches": 3,
+        "entries": 45,
+        "wasmEntries": 21,
+        "apiEntries": [],
+        "catalog": "offline-assets.c711791e2ef1120fbeae8eff2834120eca26f44770b2e3974757a961eb7acd14.json",
+        "controlled": true
+      },
+      "pass": true
+    },
+    {
+      "step": "3-network-off-and-server-stopped-reload",
+      "utc": "2026-12-02T14:59:09.043Z",
+      "detail": {
+        "serverRunning": false,
+        "browserOffline": true,
+        "runtime": {
+          "initCount": 1,
+          "initMs": 132.40000000037253,
+          "runtimeMs": 121.40000000037253,
+          "execution": "worker",
+          "protocol": "worker-rpc-v1"
+        }
+      },
+      "pass": true,
+      "screenshot": "screenshots/3-3-network-off-and-server-stopped-reload.png"
+    },
+    {
+      "step": "4-offline-local-new-seed-777",
+      "utc": "2026-12-02T14:59:10.683Z",
+      "detail": {
+        "mode": "local",
+        "seed": 777,
+        "computeMs": 799.4,
+        "requestMs": 1164.6,
+        "clickToStatusCompleteMs": 1222.2927009999985,
+        "coreBuildId": "git:ccc0dc072b3a"
+      },
+      "pass": true,
+      "screenshot": "screenshots/4-4-offline-local-new-seed-777.png"
+    },
+    {
+      "step": "5-offline-new-tab-local-seed-1001",
+      "utc": "2026-12-02T14:59:15.640Z",
+      "detail": {
+        "gotoToReadyMs": 1043.9755430000005,
+        "navigation": {
+          "domContentLoadedMs": 193.80000000074506,
+          "loadEventEndMs": 217.40000000037253
+        },
+        "runtime": {
+          "initCount": 1,
+          "initMs": 194.09999999962747,
+          "runtimeMs": 179.5,
+          "execution": "worker",
+          "protocol": "worker-rpc-v1"
+        },
+        "local": {
+          "mode": "local",
+          "seed": 1001,
+          "computeMs": 893.9,
+          "requestMs": 1308,
+          "clickToStatusCompleteMs": 1441.5186469999971,
+          "coreBuildId": "git:ccc0dc072b3a"
+        }
+      },
+      "pass": true,
+      "screenshot": "screenshots/5-5-offline-new-tab-local-seed-1001.png"
+    },
+    {
+      "step": "6-offline-remote-fails-clearly",
+      "utc": "2026-12-02T14:59:19.211Z",
+      "detail": {
+        "alert": "Remote API is unavailable. Check the connection and retry.",
+        "remoteResultShown": false,
+        "localFallback": false
+      },
+      "pass": true,
+      "screenshot": "screenshots/6-6-offline-remote-fails-clearly.png"
+    },
+    {
+      "step": "7-restore-and-remote-recovers",
+      "utc": "2026-12-02T15:00:26.240Z",
+      "detail": {
+        "mode": "remote",
+        "seed": 1003,
+        "computeMs": 170.59,
+        "requestMs": 346.8,
+        "clickToStatusCompleteMs": 5197.779880000016,
+        "coreBuildId": "git:ccc0dc072b3a"
+      },
+      "pass": true,
+      "screenshot": "screenshots/7-7-restore-and-remote-recovers.png"
+    }
+  ],
+  "apiRequestsObserved": [
+    {
+      "url": "http://127.0.0.1:8081/api/v1/terrains",
+      "byServiceWorker": false,
+      "utc": "2026-12-02T14:59:01.618Z"
+    },
+    {
+      "url": "http://127.0.0.1:8081/api/v1/terrains",
+      "byServiceWorker": true,
+      "utc": "2026-12-02T14:59:01.622Z"
+    },
+    {
+      "url": "http://127.0.0.1:8081/api/v1/terrains",
+      "byServiceWorker": false,
+      "utc": "2026-12-02T15:00:21.183Z"
+    },
+    {
+      "url": "http://127.0.0.1:8081/api/v1/terrains",
+      "byServiceWorker": true,
+      "utc": "2026-12-02T15:00:21.185Z"
+    },
+    {
+      "url": "http://127.0.0.1:8081/api/v1/terrains",
+      "byServiceWorker": false,
+      "utc": "2026-12-02T15:01:23.678Z"
+    },
+    {
+      "url": "http://127.0.0.1:8081/api/v1/terrains",
+      "byServiceWorker": true,
+      "utc": "2026-12-02T15:01:23.680Z"
+    }
+  ],
+  "allPassed": true
+}

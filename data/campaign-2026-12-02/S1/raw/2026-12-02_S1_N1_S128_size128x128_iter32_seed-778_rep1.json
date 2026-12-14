@@ -1,0 +1,1739 @@
+{
+  "formatVersion": "architecture-race-export-v1",
+  "experiment": {
+    "configuration": {
+      "schemaVersion": "architecture-race-v1",
+      "terrain": {
+        "heightMap": {
+          "seed": -778,
+          "width": 128,
+          "height": 128,
+          "noiseScale": 0.03,
+          "octaves": 4,
+          "heightMultiplier": 30,
+          "algorithmVersion": "value-noise-fbm-v1"
+        },
+        "mountainStrength": 0.55,
+        "warpStrength": 2,
+        "iterations": 32,
+        "plainsCoverage": 0.45,
+        "mountainCoverage": 0.3,
+        "globalWarmth": 0.6,
+        "vegetationDensity": 1,
+        "landformRegionScale": 1,
+        "globalMoisture": 0.65,
+        "seaLevel": 0.16,
+        "rainfall": 0.05,
+        "evaporation": 0.1,
+        "algorithmVersion": "diverse-landscape-v14"
+      },
+      "measuredPairs": 20,
+      "warmupPairs": 1,
+      "order": "sequential-alternating-local-first"
+    },
+    "metadata": {
+      "experimentId": "53dee5aa-b555-43ec-b88e-b1d85e990662",
+      "startedAt": "2026-12-02T14:28:02.259Z",
+      "endedAt": "2026-12-02T14:28:50.983Z",
+      "expectedIdentity": {
+        "algorithmVersion": "diverse-landscape-v14",
+        "resultVersion": "landscape-ecology-v15",
+        "workload": "landscape-ecology-hydraulic-v15",
+        "executionProfile": "landscape-worker-json-v15",
+        "simulationVersion": "hydraulic-grid-v1"
+      },
+      "coreBuildIds": {
+        "local": "git:ccc0dc072b3a",
+        "remote": "git:ccc0dc072b3a"
+      },
+      "applicationRevision": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+      "hardware": null,
+      "server": null,
+      "network": null,
+      "cacheState": null,
+      "preparation": null,
+      "notes": null,
+      "startup": {
+        "origin": "before-experiment",
+        "initMs": 162.30000000074506,
+        "runtimeMs": 151.5,
+        "initCount": 1,
+        "execution": "worker",
+        "protocol": "worker-rpc-v1",
+        "runtimeVersion": null
+      },
+      "interruptions": []
+    },
+    "trials": [
+      {
+        "phase": "warmup",
+        "pairIndex": null,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:warmup",
+        "trialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:warmup:local",
+        "mode": "local",
+        "position": 0,
+        "status": "success",
+        "computeMs": 692.6,
+        "requestMs": 955.0999999996275,
+        "identity": {
+          "coreBuildId": "git:ccc0dc072b3a",
+          "algorithmVersion": "diverse-landscape-v14",
+          "resultVersion": "landscape-ecology-v15",
+          "workload": "landscape-ecology-hydraulic-v15",
+          "executionProfile": "landscape-worker-json-v15",
+          "simulationVersion": "hydraulic-grid-v1"
+        },
+        "diagnostics": {
+          "width": 128,
+          "height": 128,
+          "treeCount": 138,
+          "rockCount": 32
+        }
+      },
+      {
+        "phase": "warmup",
+        "pairIndex": null,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:warmup",
+        "trialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:warmup:remote",
+        "mode": "remote",
+        "position": 1,
+        "status": "success",
+        "computeMs": 48.1341,
+        "requestMs": 1383.4000000003725,
+        "identity": {
+          "coreBuildId": "git:ccc0dc072b3a",
+          "algorithmVersion": "diverse-landscape-v14",
+          "resultVersion": "landscape-ecology-v15",
+          "workload": "landscape-ecology-hydraulic-v15",
+          "executionProfile": "landscape-worker-json-v15",
+          "simulationVersion": "hydraulic-grid-v1"
+        },
+        "diagnostics": {
+          "width": 128,
+          "height": 128,
+          "treeCount": 138,
+          "rockCount": 32
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 0,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:0",
+        "trialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:0:local",
+        "mode": "local",
+        "position": 0,
+        "status": "success",
+        "computeMs": 686.5,
+        "requestMs": 929,
+        "identity": {
+          "coreBuildId": "git:ccc0dc072b3a",
+          "algorithmVersion": "diverse-landscape-v14",
+          "resultVersion": "landscape-ecology-v15",
+          "workload": "landscape-ecology-hydraulic-v15",
+          "executionProfile": "landscape-worker-json-v15",
+          "simulationVersion": "hydraulic-grid-v1"
+        },
+        "diagnostics": {
+          "width": 128,
+          "height": 128,
+          "treeCount": 138,
+          "rockCount": 32
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 0,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:0",
+        "trialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:0:remote",
+        "mode": "remote",
+        "position": 1,
+        "status": "success",
+        "computeMs": 47.3593,
+        "requestMs": 1382.199999999255,
+        "identity": {
+          "coreBuildId": "git:ccc0dc072b3a",
+          "algorithmVersion": "diverse-landscape-v14",
+          "resultVersion": "landscape-ecology-v15",
+          "workload": "landscape-ecology-hydraulic-v15",
+          "executionProfile": "landscape-worker-json-v15",
+          "simulationVersion": "hydraulic-grid-v1"
+        },
+        "diagnostics": {
+          "width": 128,
+          "height": 128,
+          "treeCount": 138,
+          "rockCount": 32
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 1,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:1",
+        "trialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:1:remote",
+        "mode": "remote",
+        "position": 0,
+        "status": "success",
+        "computeMs": 50.3422,
+        "requestMs": 1375.5,
+        "identity": {
+          "coreBuildId": "git:ccc0dc072b3a",
+          "algorithmVersion": "diverse-landscape-v14",
+          "resultVersion": "landscape-ecology-v15",
+          "workload": "landscape-ecology-hydraulic-v15",
+          "executionProfile": "landscape-worker-json-v15",
+          "simulationVersion": "hydraulic-grid-v1"
+        },
+        "diagnostics": {
+          "width": 128,
+          "height": 128,
+          "treeCount": 138,
+          "rockCount": 32
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 1,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:1",
+        "trialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:1:local",
+        "mode": "local",
+        "position": 1,
+        "status": "success",
+        "computeMs": 690,
+        "requestMs": 933.0999999996275,
+        "identity": {
+          "coreBuildId": "git:ccc0dc072b3a",
+          "algorithmVersion": "diverse-landscape-v14",
+          "resultVersion": "landscape-ecology-v15",
+          "workload": "landscape-ecology-hydraulic-v15",
+          "executionProfile": "landscape-worker-json-v15",
+          "simulationVersion": "hydraulic-grid-v1"
+        },
+        "diagnostics": {
+          "width": 128,
+          "height": 128,
+          "treeCount": 138,
+          "rockCount": 32
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 2,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:2",
+        "trialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:2:local",
+        "mode": "local",
+        "position": 0,
+        "status": "success",
+        "computeMs": 684.2,
+        "requestMs": 924.7000000011176,
+        "identity": {
+          "coreBuildId": "git:ccc0dc072b3a",
+          "algorithmVersion": "diverse-landscape-v14",
+          "resultVersion": "landscape-ecology-v15",
+          "workload": "landscape-ecology-hydraulic-v15",
+          "executionProfile": "landscape-worker-json-v15",
+          "simulationVersion": "hydraulic-grid-v1"
+        },
+        "diagnostics": {
+          "width": 128,
+          "height": 128,
+          "treeCount": 138,
+          "rockCount": 32
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 2,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:2",
+        "trialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:2:remote",
+        "mode": "remote",
+        "position": 1,
+        "status": "success",
+        "computeMs": 47.3153,
+        "requestMs": 1381.9000000003725,
+        "identity": {
+          "coreBuildId": "git:ccc0dc072b3a",
+          "algorithmVersion": "diverse-landscape-v14",
+          "resultVersion": "landscape-ecology-v15",
+          "workload": "landscape-ecology-hydraulic-v15",
+          "executionProfile": "landscape-worker-json-v15",
+          "simulationVersion": "hydraulic-grid-v1"
+        },
+        "diagnostics": {
+          "width": 128,
+          "height": 128,
+          "treeCount": 138,
+          "rockCount": 32
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 3,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:3",
+        "trialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:3:remote",
+        "mode": "remote",
+        "position": 0,
+        "status": "success",
+        "computeMs": 48.4631,
+        "requestMs": 1383.2000000011176,
+        "identity": {
+          "coreBuildId": "git:ccc0dc072b3a",
+          "algorithmVersion": "diverse-landscape-v14",
+          "resultVersion": "landscape-ecology-v15",
+          "workload": "landscape-ecology-hydraulic-v15",
+          "executionProfile": "landscape-worker-json-v15",
+          "simulationVersion": "hydraulic-grid-v1"
+        },
+        "diagnostics": {
+          "width": 128,
+          "height": 128,
+          "treeCount": 138,
+          "rockCount": 32
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 3,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:3",
+        "trialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:3:local",
+        "mode": "local",
+        "position": 1,
+        "status": "success",
+        "computeMs": 685,
+        "requestMs": 927.5999999996275,
+        "identity": {
+          "coreBuildId": "git:ccc0dc072b3a",
+          "algorithmVersion": "diverse-landscape-v14",
+          "resultVersion": "landscape-ecology-v15",
+          "workload": "landscape-ecology-hydraulic-v15",
+          "executionProfile": "landscape-worker-json-v15",
+          "simulationVersion": "hydraulic-grid-v1"
+        },
+        "diagnostics": {
+          "width": 128,
+          "height": 128,
+          "treeCount": 138,
+          "rockCount": 32
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 4,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:4",
+        "trialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:4:local",
+        "mode": "local",
+        "position": 0,
+        "status": "success",
+        "computeMs": 688.6,
+        "requestMs": 932.0999999996275,
+        "identity": {
+          "coreBuildId": "git:ccc0dc072b3a",
+          "algorithmVersion": "diverse-landscape-v14",
+          "resultVersion": "landscape-ecology-v15",
+          "workload": "landscape-ecology-hydraulic-v15",
+          "executionProfile": "landscape-worker-json-v15",
+          "simulationVersion": "hydraulic-grid-v1"
+        },
+        "diagnostics": {
+          "width": 128,
+          "height": 128,
+          "treeCount": 138,
+          "rockCount": 32
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 4,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:4",
+        "trialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:4:remote",
+        "mode": "remote",
+        "position": 1,
+        "status": "success",
+        "computeMs": 63.3237,
+        "requestMs": 1379.300000000745,
+        "identity": {
+          "coreBuildId": "git:ccc0dc072b3a",
+          "algorithmVersion": "diverse-landscape-v14",
+          "resultVersion": "landscape-ecology-v15",
+          "workload": "landscape-ecology-hydraulic-v15",
+          "executionProfile": "landscape-worker-json-v15",
+          "simulationVersion": "hydraulic-grid-v1"
+        },
+        "diagnostics": {
+          "width": 128,
+          "height": 128,
+          "treeCount": 138,
+          "rockCount": 32
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 5,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:5",
+        "trialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:5:remote",
+        "mode": "remote",
+        "position": 0,
+        "status": "success",
+        "computeMs": 50.9407,
+        "requestMs": 1377.5,
+        "identity": {
+          "coreBuildId": "git:ccc0dc072b3a",
+          "algorithmVersion": "diverse-landscape-v14",
+          "resultVersion": "landscape-ecology-v15",
+          "workload": "landscape-ecology-hydraulic-v15",
+          "executionProfile": "landscape-worker-json-v15",
+          "simulationVersion": "hydraulic-grid-v1"
+        },
+        "diagnostics": {
+          "width": 128,
+          "height": 128,
+          "treeCount": 138,
+          "rockCount": 32
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 5,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:5",
+        "trialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:5:local",
+        "mode": "local",
+        "position": 1,
+        "status": "success",
+        "computeMs": 684.3999,
+        "requestMs": 925.4000000003725,
+        "identity": {
+          "coreBuildId": "git:ccc0dc072b3a",
+          "algorithmVersion": "diverse-landscape-v14",
+          "resultVersion": "landscape-ecology-v15",
+          "workload": "landscape-ecology-hydraulic-v15",
+          "executionProfile": "landscape-worker-json-v15",
+          "simulationVersion": "hydraulic-grid-v1"
+        },
+        "diagnostics": {
+          "width": 128,
+          "height": 128,
+          "treeCount": 138,
+          "rockCount": 32
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 6,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:6",
+        "trialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:6:local",
+        "mode": "local",
+        "position": 0,
+        "status": "success",
+        "computeMs": 686.7999,
+        "requestMs": 931.1999999992549,
+        "identity": {
+          "coreBuildId": "git:ccc0dc072b3a",
+          "algorithmVersion": "diverse-landscape-v14",
+          "resultVersion": "landscape-ecology-v15",
+          "workload": "landscape-ecology-hydraulic-v15",
+          "executionProfile": "landscape-worker-json-v15",
+          "simulationVersion": "hydraulic-grid-v1"
+        },
+        "diagnostics": {
+          "width": 128,
+          "height": 128,
+          "treeCount": 138,
+          "rockCount": 32
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 6,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:6",
+        "trialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:6:remote",
+        "mode": "remote",
+        "position": 1,
+        "status": "success",
+        "computeMs": 47.1174,
+        "requestMs": 1382.199999999255,
+        "identity": {
+          "coreBuildId": "git:ccc0dc072b3a",
+          "algorithmVersion": "diverse-landscape-v14",
+          "resultVersion": "landscape-ecology-v15",
+          "workload": "landscape-ecology-hydraulic-v15",
+          "executionProfile": "landscape-worker-json-v15",
+          "simulationVersion": "hydraulic-grid-v1"
+        },
+        "diagnostics": {
+          "width": 128,
+          "height": 128,
+          "treeCount": 138,
+          "rockCount": 32
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 7,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:7",
+        "trialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:7:remote",
+        "mode": "remote",
+        "position": 0,
+        "status": "success",
+        "computeMs": 48.1338,
+        "requestMs": 1380.1000000014901,
+        "identity": {
+          "coreBuildId": "git:ccc0dc072b3a",
+          "algorithmVersion": "diverse-landscape-v14",
+          "resultVersion": "landscape-ecology-v15",
+          "workload": "landscape-ecology-hydraulic-v15",
+          "executionProfile": "landscape-worker-json-v15",
+          "simulationVersion": "hydraulic-grid-v1"
+        },
+        "diagnostics": {
+          "width": 128,
+          "height": 128,
+          "treeCount": 138,
+          "rockCount": 32
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 7,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:7",
+        "trialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:7:local",
+        "mode": "local",
+        "position": 1,
+        "status": "success",
+        "computeMs": 685.8,
+        "requestMs": 926.0999999996275,
+        "identity": {
+          "coreBuildId": "git:ccc0dc072b3a",
+          "algorithmVersion": "diverse-landscape-v14",
+          "resultVersion": "landscape-ecology-v15",
+          "workload": "landscape-ecology-hydraulic-v15",
+          "executionProfile": "landscape-worker-json-v15",
+          "simulationVersion": "hydraulic-grid-v1"
+        },
+        "diagnostics": {
+          "width": 128,
+          "height": 128,
+          "treeCount": 138,
+          "rockCount": 32
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 8,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:8",
+        "trialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:8:local",
+        "mode": "local",
+        "position": 0,
+        "status": "success",
+        "computeMs": 685.0999,
+        "requestMs": 931.4000000003725,
+        "identity": {
+          "coreBuildId": "git:ccc0dc072b3a",
+          "algorithmVersion": "diverse-landscape-v14",
+          "resultVersion": "landscape-ecology-v15",
+          "workload": "landscape-ecology-hydraulic-v15",
+          "executionProfile": "landscape-worker-json-v15",
+          "simulationVersion": "hydraulic-grid-v1"
+        },
+        "diagnostics": {
+          "width": 128,
+          "height": 128,
+          "treeCount": 138,
+          "rockCount": 32
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 8,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:8",
+        "trialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:8:remote",
+        "mode": "remote",
+        "position": 1,
+        "status": "success",
+        "computeMs": 47.7069,
+        "requestMs": 1380.9000000003725,
+        "identity": {
+          "coreBuildId": "git:ccc0dc072b3a",
+          "algorithmVersion": "diverse-landscape-v14",
+          "resultVersion": "landscape-ecology-v15",
+          "workload": "landscape-ecology-hydraulic-v15",
+          "executionProfile": "landscape-worker-json-v15",
+          "simulationVersion": "hydraulic-grid-v1"
+        },
+        "diagnostics": {
+          "width": 128,
+          "height": 128,
+          "treeCount": 138,
+          "rockCount": 32
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 9,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:9",
+        "trialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:9:remote",
+        "mode": "remote",
+        "position": 0,
+        "status": "success",
+        "computeMs": 48.0198,
+        "requestMs": 1377.0999999996275,
+        "identity": {
+          "coreBuildId": "git:ccc0dc072b3a",
+          "algorithmVersion": "diverse-landscape-v14",
+          "resultVersion": "landscape-ecology-v15",
+          "workload": "landscape-ecology-hydraulic-v15",
+          "executionProfile": "landscape-worker-json-v15",
+          "simulationVersion": "hydraulic-grid-v1"
+        },
+        "diagnostics": {
+          "width": 128,
+          "height": 128,
+          "treeCount": 138,
+          "rockCount": 32
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 9,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:9",
+        "trialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:9:local",
+        "mode": "local",
+        "position": 1,
+        "status": "success",
+        "computeMs": 685.5,
+        "requestMs": 925.4000000003725,
+        "identity": {
+          "coreBuildId": "git:ccc0dc072b3a",
+          "algorithmVersion": "diverse-landscape-v14",
+          "resultVersion": "landscape-ecology-v15",
+          "workload": "landscape-ecology-hydraulic-v15",
+          "executionProfile": "landscape-worker-json-v15",
+          "simulationVersion": "hydraulic-grid-v1"
+        },
+        "diagnostics": {
+          "width": 128,
+          "height": 128,
+          "treeCount": 138,
+          "rockCount": 32
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 10,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:10",
+        "trialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:10:local",
+        "mode": "local",
+        "position": 0,
+        "status": "success",
+        "computeMs": 686.5,
+        "requestMs": 929.2999999988824,
+        "identity": {
+          "coreBuildId": "git:ccc0dc072b3a",
+          "algorithmVersion": "diverse-landscape-v14",
+          "resultVersion": "landscape-ecology-v15",
+          "workload": "landscape-ecology-hydraulic-v15",
+          "executionProfile": "landscape-worker-json-v15",
+          "simulationVersion": "hydraulic-grid-v1"
+        },
+        "diagnostics": {
+          "width": 128,
+          "height": 128,
+          "treeCount": 138,
+          "rockCount": 32
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 10,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:10",
+        "trialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:10:remote",
+        "mode": "remote",
+        "position": 1,
+        "status": "success",
+        "computeMs": 85.7097,
+        "requestMs": 1375.6000000014901,
+        "identity": {
+          "coreBuildId": "git:ccc0dc072b3a",
+          "algorithmVersion": "diverse-landscape-v14",
+          "resultVersion": "landscape-ecology-v15",
+          "workload": "landscape-ecology-hydraulic-v15",
+          "executionProfile": "landscape-worker-json-v15",
+          "simulationVersion": "hydraulic-grid-v1"
+        },
+        "diagnostics": {
+          "width": 128,
+          "height": 128,
+          "treeCount": 138,
+          "rockCount": 32
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 11,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:11",
+        "trialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:11:remote",
+        "mode": "remote",
+        "position": 0,
+        "status": "success",
+        "computeMs": 47.3046,
+        "requestMs": 1377.199999999255,
+        "identity": {
+          "coreBuildId": "git:ccc0dc072b3a",
+          "algorithmVersion": "diverse-landscape-v14",
+          "resultVersion": "landscape-ecology-v15",
+          "workload": "landscape-ecology-hydraulic-v15",
+          "executionProfile": "landscape-worker-json-v15",
+          "simulationVersion": "hydraulic-grid-v1"
+        },
+        "diagnostics": {
+          "width": 128,
+          "height": 128,
+          "treeCount": 138,
+          "rockCount": 32
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 11,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:11",
+        "trialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:11:local",
+        "mode": "local",
+        "position": 1,
+        "status": "success",
+        "computeMs": 686.8,
+        "requestMs": 952.5,
+        "identity": {
+          "coreBuildId": "git:ccc0dc072b3a",
+          "algorithmVersion": "diverse-landscape-v14",
+          "resultVersion": "landscape-ecology-v15",
+          "workload": "landscape-ecology-hydraulic-v15",
+          "executionProfile": "landscape-worker-json-v15",
+          "simulationVersion": "hydraulic-grid-v1"
+        },
+        "diagnostics": {
+          "width": 128,
+          "height": 128,
+          "treeCount": 138,
+          "rockCount": 32
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 12,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:12",
+        "trialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:12:local",
+        "mode": "local",
+        "position": 0,
+        "status": "success",
+        "computeMs": 684.5,
+        "requestMs": 935.4000000003725,
+        "identity": {
+          "coreBuildId": "git:ccc0dc072b3a",
+          "algorithmVersion": "diverse-landscape-v14",
+          "resultVersion": "landscape-ecology-v15",
+          "workload": "landscape-ecology-hydraulic-v15",
+          "executionProfile": "landscape-worker-json-v15",
+          "simulationVersion": "hydraulic-grid-v1"
+        },
+        "diagnostics": {
+          "width": 128,
+          "height": 128,
+          "treeCount": 138,
+          "rockCount": 32
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 12,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:12",
+        "trialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:12:remote",
+        "mode": "remote",
+        "position": 1,
+        "status": "success",
+        "computeMs": 47.5105,
+        "requestMs": 1384.7000000011176,
+        "identity": {
+          "coreBuildId": "git:ccc0dc072b3a",
+          "algorithmVersion": "diverse-landscape-v14",
+          "resultVersion": "landscape-ecology-v15",
+          "workload": "landscape-ecology-hydraulic-v15",
+          "executionProfile": "landscape-worker-json-v15",
+          "simulationVersion": "hydraulic-grid-v1"
+        },
+        "diagnostics": {
+          "width": 128,
+          "height": 128,
+          "treeCount": 138,
+          "rockCount": 32
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 13,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:13",
+        "trialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:13:remote",
+        "mode": "remote",
+        "position": 0,
+        "status": "success",
+        "computeMs": 47.9552,
+        "requestMs": 1382.0999999996275,
+        "identity": {
+          "coreBuildId": "git:ccc0dc072b3a",
+          "algorithmVersion": "diverse-landscape-v14",
+          "resultVersion": "landscape-ecology-v15",
+          "workload": "landscape-ecology-hydraulic-v15",
+          "executionProfile": "landscape-worker-json-v15",
+          "simulationVersion": "hydraulic-grid-v1"
+        },
+        "diagnostics": {
+          "width": 128,
+          "height": 128,
+          "treeCount": 138,
+          "rockCount": 32
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 13,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:13",
+        "trialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:13:local",
+        "mode": "local",
+        "position": 1,
+        "status": "success",
+        "computeMs": 683.7,
+        "requestMs": 924.8000000007451,
+        "identity": {
+          "coreBuildId": "git:ccc0dc072b3a",
+          "algorithmVersion": "diverse-landscape-v14",
+          "resultVersion": "landscape-ecology-v15",
+          "workload": "landscape-ecology-hydraulic-v15",
+          "executionProfile": "landscape-worker-json-v15",
+          "simulationVersion": "hydraulic-grid-v1"
+        },
+        "diagnostics": {
+          "width": 128,
+          "height": 128,
+          "treeCount": 138,
+          "rockCount": 32
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 14,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:14",
+        "trialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:14:local",
+        "mode": "local",
+        "position": 0,
+        "status": "success",
+        "computeMs": 685.8,
+        "requestMs": 931.8000000007451,
+        "identity": {
+          "coreBuildId": "git:ccc0dc072b3a",
+          "algorithmVersion": "diverse-landscape-v14",
+          "resultVersion": "landscape-ecology-v15",
+          "workload": "landscape-ecology-hydraulic-v15",
+          "executionProfile": "landscape-worker-json-v15",
+          "simulationVersion": "hydraulic-grid-v1"
+        },
+        "diagnostics": {
+          "width": 128,
+          "height": 128,
+          "treeCount": 138,
+          "rockCount": 32
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 14,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:14",
+        "trialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:14:remote",
+        "mode": "remote",
+        "position": 1,
+        "status": "success",
+        "computeMs": 47.5782,
+        "requestMs": 1382.5999999996275,
+        "identity": {
+          "coreBuildId": "git:ccc0dc072b3a",
+          "algorithmVersion": "diverse-landscape-v14",
+          "resultVersion": "landscape-ecology-v15",
+          "workload": "landscape-ecology-hydraulic-v15",
+          "executionProfile": "landscape-worker-json-v15",
+          "simulationVersion": "hydraulic-grid-v1"
+        },
+        "diagnostics": {
+          "width": 128,
+          "height": 128,
+          "treeCount": 138,
+          "rockCount": 32
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 15,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:15",
+        "trialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:15:remote",
+        "mode": "remote",
+        "position": 0,
+        "status": "success",
+        "computeMs": 47.1696,
+        "requestMs": 1376,
+        "identity": {
+          "coreBuildId": "git:ccc0dc072b3a",
+          "algorithmVersion": "diverse-landscape-v14",
+          "resultVersion": "landscape-ecology-v15",
+          "workload": "landscape-ecology-hydraulic-v15",
+          "executionProfile": "landscape-worker-json-v15",
+          "simulationVersion": "hydraulic-grid-v1"
+        },
+        "diagnostics": {
+          "width": 128,
+          "height": 128,
+          "treeCount": 138,
+          "rockCount": 32
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 15,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:15",
+        "trialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:15:local",
+        "mode": "local",
+        "position": 1,
+        "status": "success",
+        "computeMs": 685.8,
+        "requestMs": 928.0999999996275,
+        "identity": {
+          "coreBuildId": "git:ccc0dc072b3a",
+          "algorithmVersion": "diverse-landscape-v14",
+          "resultVersion": "landscape-ecology-v15",
+          "workload": "landscape-ecology-hydraulic-v15",
+          "executionProfile": "landscape-worker-json-v15",
+          "simulationVersion": "hydraulic-grid-v1"
+        },
+        "diagnostics": {
+          "width": 128,
+          "height": 128,
+          "treeCount": 138,
+          "rockCount": 32
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 16,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:16",
+        "trialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:16:local",
+        "mode": "local",
+        "position": 0,
+        "status": "success",
+        "computeMs": 683.1999,
+        "requestMs": 926.7000000011176,
+        "identity": {
+          "coreBuildId": "git:ccc0dc072b3a",
+          "algorithmVersion": "diverse-landscape-v14",
+          "resultVersion": "landscape-ecology-v15",
+          "workload": "landscape-ecology-hydraulic-v15",
+          "executionProfile": "landscape-worker-json-v15",
+          "simulationVersion": "hydraulic-grid-v1"
+        },
+        "diagnostics": {
+          "width": 128,
+          "height": 128,
+          "treeCount": 138,
+          "rockCount": 32
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 16,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:16",
+        "trialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:16:remote",
+        "mode": "remote",
+        "position": 1,
+        "status": "success",
+        "computeMs": 85.5305,
+        "requestMs": 1380.5999999996275,
+        "identity": {
+          "coreBuildId": "git:ccc0dc072b3a",
+          "algorithmVersion": "diverse-landscape-v14",
+          "resultVersion": "landscape-ecology-v15",
+          "workload": "landscape-ecology-hydraulic-v15",
+          "executionProfile": "landscape-worker-json-v15",
+          "simulationVersion": "hydraulic-grid-v1"
+        },
+        "diagnostics": {
+          "width": 128,
+          "height": 128,
+          "treeCount": 138,
+          "rockCount": 32
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 17,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:17",
+        "trialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:17:remote",
+        "mode": "remote",
+        "position": 0,
+        "status": "success",
+        "computeMs": 47.3317,
+        "requestMs": 1382.199999999255,
+        "identity": {
+          "coreBuildId": "git:ccc0dc072b3a",
+          "algorithmVersion": "diverse-landscape-v14",
+          "resultVersion": "landscape-ecology-v15",
+          "workload": "landscape-ecology-hydraulic-v15",
+          "executionProfile": "landscape-worker-json-v15",
+          "simulationVersion": "hydraulic-grid-v1"
+        },
+        "diagnostics": {
+          "width": 128,
+          "height": 128,
+          "treeCount": 138,
+          "rockCount": 32
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 17,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:17",
+        "trialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:17:local",
+        "mode": "local",
+        "position": 1,
+        "status": "success",
+        "computeMs": 683.7999,
+        "requestMs": 952.5,
+        "identity": {
+          "coreBuildId": "git:ccc0dc072b3a",
+          "algorithmVersion": "diverse-landscape-v14",
+          "resultVersion": "landscape-ecology-v15",
+          "workload": "landscape-ecology-hydraulic-v15",
+          "executionProfile": "landscape-worker-json-v15",
+          "simulationVersion": "hydraulic-grid-v1"
+        },
+        "diagnostics": {
+          "width": 128,
+          "height": 128,
+          "treeCount": 138,
+          "rockCount": 32
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 18,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:18",
+        "trialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:18:local",
+        "mode": "local",
+        "position": 0,
+        "status": "success",
+        "computeMs": 685.6,
+        "requestMs": 934,
+        "identity": {
+          "coreBuildId": "git:ccc0dc072b3a",
+          "algorithmVersion": "diverse-landscape-v14",
+          "resultVersion": "landscape-ecology-v15",
+          "workload": "landscape-ecology-hydraulic-v15",
+          "executionProfile": "landscape-worker-json-v15",
+          "simulationVersion": "hydraulic-grid-v1"
+        },
+        "diagnostics": {
+          "width": 128,
+          "height": 128,
+          "treeCount": 138,
+          "rockCount": 32
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 18,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:18",
+        "trialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:18:remote",
+        "mode": "remote",
+        "position": 1,
+        "status": "success",
+        "computeMs": 48.0195,
+        "requestMs": 1376.9000000003725,
+        "identity": {
+          "coreBuildId": "git:ccc0dc072b3a",
+          "algorithmVersion": "diverse-landscape-v14",
+          "resultVersion": "landscape-ecology-v15",
+          "workload": "landscape-ecology-hydraulic-v15",
+          "executionProfile": "landscape-worker-json-v15",
+          "simulationVersion": "hydraulic-grid-v1"
+        },
+        "diagnostics": {
+          "width": 128,
+          "height": 128,
+          "treeCount": 138,
+          "rockCount": 32
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 19,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:19",
+        "trialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:19:remote",
+        "mode": "remote",
+        "position": 0,
+        "status": "success",
+        "computeMs": 51.2681,
+        "requestMs": 1387.699999999255,
+        "identity": {
+          "coreBuildId": "git:ccc0dc072b3a",
+          "algorithmVersion": "diverse-landscape-v14",
+          "resultVersion": "landscape-ecology-v15",
+          "workload": "landscape-ecology-hydraulic-v15",
+          "executionProfile": "landscape-worker-json-v15",
+          "simulationVersion": "hydraulic-grid-v1"
+        },
+        "diagnostics": {
+          "width": 128,
+          "height": 128,
+          "treeCount": 138,
+          "rockCount": 32
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 19,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:19",
+        "trialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:19:local",
+        "mode": "local",
+        "position": 1,
+        "status": "success",
+        "computeMs": 687.2,
+        "requestMs": 932.1999999992549,
+        "identity": {
+          "coreBuildId": "git:ccc0dc072b3a",
+          "algorithmVersion": "diverse-landscape-v14",
+          "resultVersion": "landscape-ecology-v15",
+          "workload": "landscape-ecology-hydraulic-v15",
+          "executionProfile": "landscape-worker-json-v15",
+          "simulationVersion": "hydraulic-grid-v1"
+        },
+        "diagnostics": {
+          "width": 128,
+          "height": 128,
+          "treeCount": 138,
+          "rockCount": 32
+        }
+      }
+    ],
+    "verifications": [
+      {
+        "phase": "warmup",
+        "pairIndex": null,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:warmup",
+        "status": "compared",
+        "localTrialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:warmup:local",
+        "remoteTrialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:warmup:remote",
+        "comparison": {
+          "maxAbsoluteError": 0,
+          "meanAbsoluteError": 0,
+          "mismatchCount": 0,
+          "numericMatch": true,
+          "environmentMismatchCount": 0,
+          "vegetationMismatchCount": 0,
+          "coverageMismatchCount": 0,
+          "rockMismatchCount": 0,
+          "hydrologyMismatchCount": 0,
+          "riverMismatchCount": 0,
+          "lakeMismatchCount": 0,
+          "channelMismatchCount": 0,
+          "biomeMismatchCount": 0,
+          "biomesMatch": true,
+          "identity": "compatible"
+        },
+        "assessment": {
+          "status": "eligible",
+          "reasons": []
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 0,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:0",
+        "status": "compared",
+        "localTrialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:0:local",
+        "remoteTrialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:0:remote",
+        "comparison": {
+          "maxAbsoluteError": 0,
+          "meanAbsoluteError": 0,
+          "mismatchCount": 0,
+          "numericMatch": true,
+          "environmentMismatchCount": 0,
+          "vegetationMismatchCount": 0,
+          "coverageMismatchCount": 0,
+          "rockMismatchCount": 0,
+          "hydrologyMismatchCount": 0,
+          "riverMismatchCount": 0,
+          "lakeMismatchCount": 0,
+          "channelMismatchCount": 0,
+          "biomeMismatchCount": 0,
+          "biomesMatch": true,
+          "identity": "compatible"
+        },
+        "assessment": {
+          "status": "eligible",
+          "reasons": []
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 1,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:1",
+        "status": "compared",
+        "localTrialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:1:local",
+        "remoteTrialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:1:remote",
+        "comparison": {
+          "maxAbsoluteError": 0,
+          "meanAbsoluteError": 0,
+          "mismatchCount": 0,
+          "numericMatch": true,
+          "environmentMismatchCount": 0,
+          "vegetationMismatchCount": 0,
+          "coverageMismatchCount": 0,
+          "rockMismatchCount": 0,
+          "hydrologyMismatchCount": 0,
+          "riverMismatchCount": 0,
+          "lakeMismatchCount": 0,
+          "channelMismatchCount": 0,
+          "biomeMismatchCount": 0,
+          "biomesMatch": true,
+          "identity": "compatible"
+        },
+        "assessment": {
+          "status": "eligible",
+          "reasons": []
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 2,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:2",
+        "status": "compared",
+        "localTrialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:2:local",
+        "remoteTrialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:2:remote",
+        "comparison": {
+          "maxAbsoluteError": 0,
+          "meanAbsoluteError": 0,
+          "mismatchCount": 0,
+          "numericMatch": true,
+          "environmentMismatchCount": 0,
+          "vegetationMismatchCount": 0,
+          "coverageMismatchCount": 0,
+          "rockMismatchCount": 0,
+          "hydrologyMismatchCount": 0,
+          "riverMismatchCount": 0,
+          "lakeMismatchCount": 0,
+          "channelMismatchCount": 0,
+          "biomeMismatchCount": 0,
+          "biomesMatch": true,
+          "identity": "compatible"
+        },
+        "assessment": {
+          "status": "eligible",
+          "reasons": []
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 3,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:3",
+        "status": "compared",
+        "localTrialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:3:local",
+        "remoteTrialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:3:remote",
+        "comparison": {
+          "maxAbsoluteError": 0,
+          "meanAbsoluteError": 0,
+          "mismatchCount": 0,
+          "numericMatch": true,
+          "environmentMismatchCount": 0,
+          "vegetationMismatchCount": 0,
+          "coverageMismatchCount": 0,
+          "rockMismatchCount": 0,
+          "hydrologyMismatchCount": 0,
+          "riverMismatchCount": 0,
+          "lakeMismatchCount": 0,
+          "channelMismatchCount": 0,
+          "biomeMismatchCount": 0,
+          "biomesMatch": true,
+          "identity": "compatible"
+        },
+        "assessment": {
+          "status": "eligible",
+          "reasons": []
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 4,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:4",
+        "status": "compared",
+        "localTrialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:4:local",
+        "remoteTrialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:4:remote",
+        "comparison": {
+          "maxAbsoluteError": 0,
+          "meanAbsoluteError": 0,
+          "mismatchCount": 0,
+          "numericMatch": true,
+          "environmentMismatchCount": 0,
+          "vegetationMismatchCount": 0,
+          "coverageMismatchCount": 0,
+          "rockMismatchCount": 0,
+          "hydrologyMismatchCount": 0,
+          "riverMismatchCount": 0,
+          "lakeMismatchCount": 0,
+          "channelMismatchCount": 0,
+          "biomeMismatchCount": 0,
+          "biomesMatch": true,
+          "identity": "compatible"
+        },
+        "assessment": {
+          "status": "eligible",
+          "reasons": []
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 5,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:5",
+        "status": "compared",
+        "localTrialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:5:local",
+        "remoteTrialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:5:remote",
+        "comparison": {
+          "maxAbsoluteError": 0,
+          "meanAbsoluteError": 0,
+          "mismatchCount": 0,
+          "numericMatch": true,
+          "environmentMismatchCount": 0,
+          "vegetationMismatchCount": 0,
+          "coverageMismatchCount": 0,
+          "rockMismatchCount": 0,
+          "hydrologyMismatchCount": 0,
+          "riverMismatchCount": 0,
+          "lakeMismatchCount": 0,
+          "channelMismatchCount": 0,
+          "biomeMismatchCount": 0,
+          "biomesMatch": true,
+          "identity": "compatible"
+        },
+        "assessment": {
+          "status": "eligible",
+          "reasons": []
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 6,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:6",
+        "status": "compared",
+        "localTrialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:6:local",
+        "remoteTrialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:6:remote",
+        "comparison": {
+          "maxAbsoluteError": 0,
+          "meanAbsoluteError": 0,
+          "mismatchCount": 0,
+          "numericMatch": true,
+          "environmentMismatchCount": 0,
+          "vegetationMismatchCount": 0,
+          "coverageMismatchCount": 0,
+          "rockMismatchCount": 0,
+          "hydrologyMismatchCount": 0,
+          "riverMismatchCount": 0,
+          "lakeMismatchCount": 0,
+          "channelMismatchCount": 0,
+          "biomeMismatchCount": 0,
+          "biomesMatch": true,
+          "identity": "compatible"
+        },
+        "assessment": {
+          "status": "eligible",
+          "reasons": []
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 7,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:7",
+        "status": "compared",
+        "localTrialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:7:local",
+        "remoteTrialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:7:remote",
+        "comparison": {
+          "maxAbsoluteError": 0,
+          "meanAbsoluteError": 0,
+          "mismatchCount": 0,
+          "numericMatch": true,
+          "environmentMismatchCount": 0,
+          "vegetationMismatchCount": 0,
+          "coverageMismatchCount": 0,
+          "rockMismatchCount": 0,
+          "hydrologyMismatchCount": 0,
+          "riverMismatchCount": 0,
+          "lakeMismatchCount": 0,
+          "channelMismatchCount": 0,
+          "biomeMismatchCount": 0,
+          "biomesMatch": true,
+          "identity": "compatible"
+        },
+        "assessment": {
+          "status": "eligible",
+          "reasons": []
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 8,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:8",
+        "status": "compared",
+        "localTrialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:8:local",
+        "remoteTrialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:8:remote",
+        "comparison": {
+          "maxAbsoluteError": 0,
+          "meanAbsoluteError": 0,
+          "mismatchCount": 0,
+          "numericMatch": true,
+          "environmentMismatchCount": 0,
+          "vegetationMismatchCount": 0,
+          "coverageMismatchCount": 0,
+          "rockMismatchCount": 0,
+          "hydrologyMismatchCount": 0,
+          "riverMismatchCount": 0,
+          "lakeMismatchCount": 0,
+          "channelMismatchCount": 0,
+          "biomeMismatchCount": 0,
+          "biomesMatch": true,
+          "identity": "compatible"
+        },
+        "assessment": {
+          "status": "eligible",
+          "reasons": []
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 9,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:9",
+        "status": "compared",
+        "localTrialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:9:local",
+        "remoteTrialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:9:remote",
+        "comparison": {
+          "maxAbsoluteError": 0,
+          "meanAbsoluteError": 0,
+          "mismatchCount": 0,
+          "numericMatch": true,
+          "environmentMismatchCount": 0,
+          "vegetationMismatchCount": 0,
+          "coverageMismatchCount": 0,
+          "rockMismatchCount": 0,
+          "hydrologyMismatchCount": 0,
+          "riverMismatchCount": 0,
+          "lakeMismatchCount": 0,
+          "channelMismatchCount": 0,
+          "biomeMismatchCount": 0,
+          "biomesMatch": true,
+          "identity": "compatible"
+        },
+        "assessment": {
+          "status": "eligible",
+          "reasons": []
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 10,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:10",
+        "status": "compared",
+        "localTrialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:10:local",
+        "remoteTrialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:10:remote",
+        "comparison": {
+          "maxAbsoluteError": 0,
+          "meanAbsoluteError": 0,
+          "mismatchCount": 0,
+          "numericMatch": true,
+          "environmentMismatchCount": 0,
+          "vegetationMismatchCount": 0,
+          "coverageMismatchCount": 0,
+          "rockMismatchCount": 0,
+          "hydrologyMismatchCount": 0,
+          "riverMismatchCount": 0,
+          "lakeMismatchCount": 0,
+          "channelMismatchCount": 0,
+          "biomeMismatchCount": 0,
+          "biomesMatch": true,
+          "identity": "compatible"
+        },
+        "assessment": {
+          "status": "eligible",
+          "reasons": []
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 11,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:11",
+        "status": "compared",
+        "localTrialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:11:local",
+        "remoteTrialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:11:remote",
+        "comparison": {
+          "maxAbsoluteError": 0,
+          "meanAbsoluteError": 0,
+          "mismatchCount": 0,
+          "numericMatch": true,
+          "environmentMismatchCount": 0,
+          "vegetationMismatchCount": 0,
+          "coverageMismatchCount": 0,
+          "rockMismatchCount": 0,
+          "hydrologyMismatchCount": 0,
+          "riverMismatchCount": 0,
+          "lakeMismatchCount": 0,
+          "channelMismatchCount": 0,
+          "biomeMismatchCount": 0,
+          "biomesMatch": true,
+          "identity": "compatible"
+        },
+        "assessment": {
+          "status": "eligible",
+          "reasons": []
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 12,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:12",
+        "status": "compared",
+        "localTrialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:12:local",
+        "remoteTrialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:12:remote",
+        "comparison": {
+          "maxAbsoluteError": 0,
+          "meanAbsoluteError": 0,
+          "mismatchCount": 0,
+          "numericMatch": true,
+          "environmentMismatchCount": 0,
+          "vegetationMismatchCount": 0,
+          "coverageMismatchCount": 0,
+          "rockMismatchCount": 0,
+          "hydrologyMismatchCount": 0,
+          "riverMismatchCount": 0,
+          "lakeMismatchCount": 0,
+          "channelMismatchCount": 0,
+          "biomeMismatchCount": 0,
+          "biomesMatch": true,
+          "identity": "compatible"
+        },
+        "assessment": {
+          "status": "eligible",
+          "reasons": []
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 13,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:13",
+        "status": "compared",
+        "localTrialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:13:local",
+        "remoteTrialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:13:remote",
+        "comparison": {
+          "maxAbsoluteError": 0,
+          "meanAbsoluteError": 0,
+          "mismatchCount": 0,
+          "numericMatch": true,
+          "environmentMismatchCount": 0,
+          "vegetationMismatchCount": 0,
+          "coverageMismatchCount": 0,
+          "rockMismatchCount": 0,
+          "hydrologyMismatchCount": 0,
+          "riverMismatchCount": 0,
+          "lakeMismatchCount": 0,
+          "channelMismatchCount": 0,
+          "biomeMismatchCount": 0,
+          "biomesMatch": true,
+          "identity": "compatible"
+        },
+        "assessment": {
+          "status": "eligible",
+          "reasons": []
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 14,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:14",
+        "status": "compared",
+        "localTrialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:14:local",
+        "remoteTrialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:14:remote",
+        "comparison": {
+          "maxAbsoluteError": 0,
+          "meanAbsoluteError": 0,
+          "mismatchCount": 0,
+          "numericMatch": true,
+          "environmentMismatchCount": 0,
+          "vegetationMismatchCount": 0,
+          "coverageMismatchCount": 0,
+          "rockMismatchCount": 0,
+          "hydrologyMismatchCount": 0,
+          "riverMismatchCount": 0,
+          "lakeMismatchCount": 0,
+          "channelMismatchCount": 0,
+          "biomeMismatchCount": 0,
+          "biomesMatch": true,
+          "identity": "compatible"
+        },
+        "assessment": {
+          "status": "eligible",
+          "reasons": []
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 15,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:15",
+        "status": "compared",
+        "localTrialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:15:local",
+        "remoteTrialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:15:remote",
+        "comparison": {
+          "maxAbsoluteError": 0,
+          "meanAbsoluteError": 0,
+          "mismatchCount": 0,
+          "numericMatch": true,
+          "environmentMismatchCount": 0,
+          "vegetationMismatchCount": 0,
+          "coverageMismatchCount": 0,
+          "rockMismatchCount": 0,
+          "hydrologyMismatchCount": 0,
+          "riverMismatchCount": 0,
+          "lakeMismatchCount": 0,
+          "channelMismatchCount": 0,
+          "biomeMismatchCount": 0,
+          "biomesMatch": true,
+          "identity": "compatible"
+        },
+        "assessment": {
+          "status": "eligible",
+          "reasons": []
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 16,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:16",
+        "status": "compared",
+        "localTrialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:16:local",
+        "remoteTrialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:16:remote",
+        "comparison": {
+          "maxAbsoluteError": 0,
+          "meanAbsoluteError": 0,
+          "mismatchCount": 0,
+          "numericMatch": true,
+          "environmentMismatchCount": 0,
+          "vegetationMismatchCount": 0,
+          "coverageMismatchCount": 0,
+          "rockMismatchCount": 0,
+          "hydrologyMismatchCount": 0,
+          "riverMismatchCount": 0,
+          "lakeMismatchCount": 0,
+          "channelMismatchCount": 0,
+          "biomeMismatchCount": 0,
+          "biomesMatch": true,
+          "identity": "compatible"
+        },
+        "assessment": {
+          "status": "eligible",
+          "reasons": []
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 17,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:17",
+        "status": "compared",
+        "localTrialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:17:local",
+        "remoteTrialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:17:remote",
+        "comparison": {
+          "maxAbsoluteError": 0,
+          "meanAbsoluteError": 0,
+          "mismatchCount": 0,
+          "numericMatch": true,
+          "environmentMismatchCount": 0,
+          "vegetationMismatchCount": 0,
+          "coverageMismatchCount": 0,
+          "rockMismatchCount": 0,
+          "hydrologyMismatchCount": 0,
+          "riverMismatchCount": 0,
+          "lakeMismatchCount": 0,
+          "channelMismatchCount": 0,
+          "biomeMismatchCount": 0,
+          "biomesMatch": true,
+          "identity": "compatible"
+        },
+        "assessment": {
+          "status": "eligible",
+          "reasons": []
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 18,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:18",
+        "status": "compared",
+        "localTrialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:18:local",
+        "remoteTrialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:18:remote",
+        "comparison": {
+          "maxAbsoluteError": 0,
+          "meanAbsoluteError": 0,
+          "mismatchCount": 0,
+          "numericMatch": true,
+          "environmentMismatchCount": 0,
+          "vegetationMismatchCount": 0,
+          "coverageMismatchCount": 0,
+          "rockMismatchCount": 0,
+          "hydrologyMismatchCount": 0,
+          "riverMismatchCount": 0,
+          "lakeMismatchCount": 0,
+          "channelMismatchCount": 0,
+          "biomeMismatchCount": 0,
+          "biomesMatch": true,
+          "identity": "compatible"
+        },
+        "assessment": {
+          "status": "eligible",
+          "reasons": []
+        }
+      },
+      {
+        "phase": "measured",
+        "pairIndex": 19,
+        "pairId": "53dee5aa-b555-43ec-b88e-b1d85e990662:19",
+        "status": "compared",
+        "localTrialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:19:local",
+        "remoteTrialId": "53dee5aa-b555-43ec-b88e-b1d85e990662:19:remote",
+        "comparison": {
+          "maxAbsoluteError": 0,
+          "meanAbsoluteError": 0,
+          "mismatchCount": 0,
+          "numericMatch": true,
+          "environmentMismatchCount": 0,
+          "vegetationMismatchCount": 0,
+          "coverageMismatchCount": 0,
+          "rockMismatchCount": 0,
+          "hydrologyMismatchCount": 0,
+          "riverMismatchCount": 0,
+          "lakeMismatchCount": 0,
+          "channelMismatchCount": 0,
+          "biomeMismatchCount": 0,
+          "biomesMatch": true,
+          "identity": "compatible"
+        },
+        "assessment": {
+          "status": "eligible",
+          "reasons": []
+        }
+      }
+    ],
+    "status": "completed",
+    "complete": true,
+    "assessment": {
+      "status": "eligible",
+      "reasons": []
+    }
+  },
+  "specialNumbers": []
+}

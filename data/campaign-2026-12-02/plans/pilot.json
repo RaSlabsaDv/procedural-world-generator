@@ -1,0 +1,8 @@
+{ "sessionId": "PILOT", "pairs": 3, "cooldownSeconds": 20,
+  "series": [
+    { "caseId": "P1", "width": 64,  "height": 64,  "iterations": 0,  "seed": 42, "network": "N0" },
+    { "caseId": "P2", "width": 128, "height": 128, "iterations": 32, "seed": 42, "network": "N0" },
+    { "caseId": "P3", "width": 256, "height": 256, "iterations": 32, "seed": 42, "network": "N0" },
+    { "caseId": "P4", "width": 256, "height": 256, "iterations": 64, "seed": 42, "network": "N0" },
+    { "caseId": "P5", "width": 512, "height": 512, "iterations": 64, "seed": 42, "network": "N0" }
+  ] }

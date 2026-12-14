@@ -1,0 +1,136 @@
+{
+  "experimentId": "0195a7eb-a79b-41ee-bd15-e6a994f41226",
+  "sessionId": "S1",
+  "series": {
+    "caseId": "S64",
+    "width": 64,
+    "height": 64,
+    "iterations": 32,
+    "seed": 42,
+    "network": "N1"
+  },
+  "pairs": 20,
+  "networkProfile": "N1",
+  "configuredConditions": {
+    "offline": false,
+    "latency": 100,
+    "downloadThroughput": 1250000,
+    "uploadThroughput": 250000
+  },
+  "startedUtc": "2026-12-02T13:29:28.685Z",
+  "finishedUtc": "2026-12-02T13:29:47.593Z",
+  "status": "completed",
+  "eligibility": "eligible",
+  "serviceWorkerTargetUnchanged": true,
+  "loadAverageBefore": [
+    5.53,
+    5.27,
+    4.39
+  ],
+  "loadAverageAfter": [
+    4.87,
+    5.16,
+    4.38
+  ],
+  "power": {
+    "supplies": {
+      "ACAD": "1",
+      "BAT1": "Full"
+    },
+    "governor": "performance",
+    "platformProfile": "performance"
+  },
+  "observedServiceWorkerFetches": [
+    {
+      "fetchToResponseEndMs": 408.72,
+      "responseBodyBytes": 377139
+    },
+    {
+      "fetchToResponseEndMs": 410.225,
+      "responseBodyBytes": 377139
+    },
+    {
+      "fetchToResponseEndMs": 408.202,
+      "responseBodyBytes": 377139
+    },
+    {
+      "fetchToResponseEndMs": 409.706,
+      "responseBodyBytes": 377139
+    },
+    {
+      "fetchToResponseEndMs": 409.819,
+      "responseBodyBytes": 377139
+    },
+    {
+      "fetchToResponseEndMs": 410.888,
+      "responseBodyBytes": 377139
+    },
+    {
+      "fetchToResponseEndMs": 406.935,
+      "responseBodyBytes": 377138
+    },
+    {
+      "fetchToResponseEndMs": 406.211,
+      "responseBodyBytes": 377139
+    },
+    {
+      "fetchToResponseEndMs": 408.669,
+      "responseBodyBytes": 377139
+    },
+    {
+      "fetchToResponseEndMs": 407.58,
+      "responseBodyBytes": 377139
+    },
+    {
+      "fetchToResponseEndMs": 407.393,
+      "responseBodyBytes": 377139
+    },
+    {
+      "fetchToResponseEndMs": 409.708,
+      "responseBodyBytes": 377139
+    },
+    {
+      "fetchToResponseEndMs": 408.993,
+      "responseBodyBytes": 377139
+    },
+    {
+      "fetchToResponseEndMs": 406.635,
+      "responseBodyBytes": 377139
+    },
+    {
+      "fetchToResponseEndMs": 407.13,
+      "responseBodyBytes": 377139
+    },
+    {
+      "fetchToResponseEndMs": 405.619,
+      "responseBodyBytes": 377139
+    },
+    {
+      "fetchToResponseEndMs": 408.728,
+      "responseBodyBytes": 377139
+    },
+    {
+      "fetchToResponseEndMs": 403.854,
+      "responseBodyBytes": 377139
+    },
+    {
+      "fetchToResponseEndMs": 411.826,
+      "responseBodyBytes": 377139
+    },
+    {
+      "fetchToResponseEndMs": 404.652,
+      "responseBodyBytes": 377139
+    },
+    {
+      "fetchToResponseEndMs": 409.157,
+      "responseBodyBytes": 377139
+    }
+  ],
+  "throttleObserved": true,
+  "pageErrors": [],
+  "exports": {
+    "json": "2026-12-02_S1_N1_S64_size64x64_iter32_seed42_rep1.json",
+    "csv": "2026-12-02_S1_N1_S64_size64x64_iter32_seed42_rep1.csv"
+  },
+  "note": "Observed SW fetch timings are Playwright resource timings for the network leg only; they are not computeMs/requestMs and are not pure network latency."
+}

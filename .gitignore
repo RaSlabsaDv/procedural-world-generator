@@ -486,3 +486,6 @@ src/client/public/wasm/
 
 # Private coursework guide, measurements and report drafts (never publish)
 /local-coursework/
+
+# Example coursework document (reference only, not part of the project)
+/Курсова -2 2026.docx

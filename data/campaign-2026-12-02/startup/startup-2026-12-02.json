@@ -1,0 +1,2559 @@
+{
+  "mode": "startup",
+  "recordedUtc": "2026-12-02T15:01:30.025Z",
+  "gitHead": "ccc0dc072b3a640886236d7f1a41435440dd37f2",
+  "base": "http://127.0.0.1:8081",
+  "cpu": "AMD Ryzen 5 5500H with Radeon Graphics",
+  "os": "Linux 6.18.62",
+  "scenarios": {
+    "C1": [
+      {
+        "repetition": 1,
+        "gotoToReadyMs": 2485.861547,
+        "navigation": {
+          "domContentLoadedMs": 121.39999999850988,
+          "loadEventEndMs": 156.59999999776483
+        },
+        "runtime": {
+          "initCount": 1,
+          "initMs": 153.90000000223517,
+          "runtimeMs": 139.69999999925494,
+          "execution": "worker",
+          "protocol": "worker-rpc-v1"
+        },
+        "firstLocal": {
+          "mode": "local",
+          "seed": 42,
+          "computeMs": 813.3,
+          "requestMs": 1193.5,
+          "clickToStatusCompleteMs": 1252.466853,
+          "coreBuildId": "git:ccc0dc072b3a"
+        },
+        "secondLocal": {
+          "mode": "local",
+          "seed": 42,
+          "computeMs": 709.4,
+          "requestMs": 995.7,
+          "clickToStatusCompleteMs": 6990.605976000006,
+          "coreBuildId": "git:ccc0dc072b3a"
+        },
+        "transfer": {
+          "requests": 48,
+          "bodyBytes": 9475453,
+          "headerBytes": 10527,
+          "wasmBodyBytes": 7882672,
+          "rows": [
+            {
+              "url": "/",
+              "byServiceWorker": false,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 2914,
+              "headerBytes": 213
+            },
+            {
+              "url": "/styles-UILMIKYG.css",
+              "byServiceWorker": false,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 1778,
+              "headerBytes": 212
+            },
+            {
+              "url": "/main-W6OFS6IA.js",
+              "byServiceWorker": false,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 388516,
+              "headerBytes": 221
+            },
+            {
+              "url": "/ngsw-worker.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 0,
+              "headerBytes": 220
+            },
+            {
+              "url": "/ngsw.json",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 6529,
+              "headerBytes": 220
+            },
+            {
+              "url": "/chunk-B4C8-U03.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 106664,
+              "headerBytes": 221
+            },
+            {
+              "url": "/chunk-Kz5ZWc8F.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 5938,
+              "headerBytes": 219
+            },
+            {
+              "url": "/chunk-qbaUJxUx.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 555231,
+              "headerBytes": 221
+            },
+            {
+              "url": "/favicon.ico",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 15086,
+              "headerBytes": 217
+            },
+            {
+              "url": "/icons/icon-192.png",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 1170,
+              "headerBytes": 213
+            },
+            {
+              "url": "/icons/icon-512.png",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 3464,
+              "headerBytes": 213
+            },
+            {
+              "url": "/index.html",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 2914,
+              "headerBytes": 213
+            },
+            {
+              "url": "/main-W6OFS6IA.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": -221,
+              "headerBytes": 221
+            },
+            {
+              "url": "/manifest.webmanifest",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 570,
+              "headerBytes": 228
+            },
+            {
+              "url": "/ngsw-worker.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": -220,
+              "headerBytes": 220
+            },
+            {
+              "url": "/offline-assets.c711791e2ef1120fbeae8eff2834120eca26f44770b2e3974757a961eb7acd14.json",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 3403,
+              "headerBytes": 220
+            },
+            {
+              "url": "/safety-worker.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 785,
+              "headerBytes": 218
+            },
+            {
+              "url": "/styles-UILMIKYG.css",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": -212,
+              "headerBytes": 212
+            },
+            {
+              "url": "/textures/microdetail/normals.png",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 201699,
+              "headerBytes": 215
+            },
+            {
+              "url": "/textures/terrain/grass.png",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 52347,
+              "headerBytes": 214
+            },
+            {
+              "url": "/textures/terrain/rock.png",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 53712,
+              "headerBytes": 214
+            },
+            {
+              "url": "/textures/terrain/sand.png",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 53176,
+              "headerBytes": 214
+            },
+            {
+              "url": "/textures/terrain/snow.png",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 43242,
+              "headerBytes": 214
+            },
+            {
+              "url": "/textures/terrain/soil.png",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 51216,
+              "headerBytes": 214
+            },
+            {
+              "url": "/textures/water/waves-normal.png",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 35766,
+              "headerBytes": 214
+            },
+            {
+              "url": "/wasm/_framework/System.Collections.Concurrent.nwukkfqf4a.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 17173,
+              "headerBytes": 221
+            },
+            {
+              "url": "/wasm/_framework/System.Collections.gpfcen0ryp.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 9493,
+              "headerBytes": 220
+            },
+            {
+              "url": "/wasm/_framework/System.IO.Pipelines.d9jdqrkwk1.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 5909,
+              "headerBytes": 220
+            },
+            {
+              "url": "/wasm/_framework/System.Linq.3ptssvj85m.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 19733,
+              "headerBytes": 221
+            },
+            {
+              "url": "/wasm/_framework/System.Memory.3ltsukq7uy.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 14101,
+              "headerBytes": 221
+            },
+            {
+              "url": "/wasm/_framework/System.Private.CoreLib.yro1uhz1pt.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 1317141,
+              "headerBytes": 223
+            },
+            {
+              "url": "/wasm/_framework/System.Runtime.InteropServices.JavaScript.ct2oms5v2h.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 40213,
+              "headerBytes": 221
+            },
+            {
+              "url": "/wasm/_framework/System.Text.Encodings.Web.yvyvdhef5x.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 28949,
+              "headerBytes": 221
+            },
+            {
+              "url": "/wasm/_framework/System.Text.Json.hymbt7k5bq.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 232725,
+              "headerBytes": 222
+            },
+            {
+              "url": "/wasm/_framework/System.Text.RegularExpressions.k1h95ig7a0.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 15125,
+              "headerBytes": 221
+            },
+            {
+              "url": "/wasm/_framework/WorldGenerator.Core.5m8a55w31c.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 81685,
+              "headerBytes": 221
+            },
+            {
+              "url": "/wasm/_framework/WorldGenerator.Wasm.vyy6f9wdry.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 147733,
+              "headerBytes": 222
+            },
+            {
+              "url": "/wasm/_framework/dotnet.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 44051,
+              "headerBytes": 220
+            },
+            {
+              "url": "/wasm/_framework/dotnet.native.b69rf9fqzs.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 2876238,
+              "headerBytes": 223
+            },
+            {
+              "url": "/wasm/_framework/dotnet.native.qmlwj21y28.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 215463,
+              "headerBytes": 221
+            },
+            {
+              "url": "/wasm/_framework/dotnet.runtime.5nc8i5dl74.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 198480,
+              "headerBytes": 221
+            },
+            {
+              "url": "/wasm/_framework/icudt_CJK.tjcz0u77k5.dat",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 956416,
+              "headerBytes": 230
+            },
+            {
+              "url": "/wasm/_framework/icudt_EFIGS.tptq2av103.dat",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 550832,
+              "headerBytes": 230
+            },
+            {
+              "url": "/wasm/_framework/icudt_no_CJK.lfu7j35m59.dat",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 1107168,
+              "headerBytes": 231
+            },
+            {
+              "url": "/wasm/world-generator-host.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 2963,
+              "headerBytes": 219
+            },
+            {
+              "url": "/wasm/world-generator-worker.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 1081,
+              "headerBytes": 219
+            },
+            {
+              "url": "/worker-basic.min.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 785,
+              "headerBytes": 218
+            },
+            {
+              "url": "/ngsw.json",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 6529,
+              "headerBytes": 220
+            }
+          ]
+        }
+      },
+      {
+        "repetition": 2,
+        "gotoToReadyMs": 2453.5176809999975,
+        "navigation": {
+          "domContentLoadedMs": 114.5,
+          "loadEventEndMs": 141.69999999925494
+        },
+        "runtime": {
+          "initCount": 1,
+          "initMs": 141.60000000149012,
+          "runtimeMs": 131.09999999776483,
+          "execution": "worker",
+          "protocol": "worker-rpc-v1"
+        },
+        "firstLocal": {
+          "mode": "local",
+          "seed": 42,
+          "computeMs": 814.3,
+          "requestMs": 1190,
+          "clickToStatusCompleteMs": 1250.0028019999954,
+          "coreBuildId": "git:ccc0dc072b3a"
+        },
+        "secondLocal": {
+          "mode": "local",
+          "seed": 42,
+          "computeMs": 714.3,
+          "requestMs": 1000.9,
+          "clickToStatusCompleteMs": 6995.759583000006,
+          "coreBuildId": "git:ccc0dc072b3a"
+        },
+        "transfer": {
+          "requests": 48,
+          "bodyBytes": 9475453,
+          "headerBytes": 10527,
+          "wasmBodyBytes": 7882672,
+          "rows": [
+            {
+              "url": "/",
+              "byServiceWorker": false,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 2914,
+              "headerBytes": 213
+            },
+            {
+              "url": "/styles-UILMIKYG.css",
+              "byServiceWorker": false,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 1778,
+              "headerBytes": 212
+            },
+            {
+              "url": "/main-W6OFS6IA.js",
+              "byServiceWorker": false,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 388516,
+              "headerBytes": 221
+            },
+            {
+              "url": "/ngsw-worker.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 0,
+              "headerBytes": 220
+            },
+            {
+              "url": "/ngsw.json",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 6529,
+              "headerBytes": 220
+            },
+            {
+              "url": "/chunk-B4C8-U03.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 106664,
+              "headerBytes": 221
+            },
+            {
+              "url": "/chunk-Kz5ZWc8F.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 5938,
+              "headerBytes": 219
+            },
+            {
+              "url": "/chunk-qbaUJxUx.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 555231,
+              "headerBytes": 221
+            },
+            {
+              "url": "/favicon.ico",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 15086,
+              "headerBytes": 217
+            },
+            {
+              "url": "/icons/icon-192.png",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 1170,
+              "headerBytes": 213
+            },
+            {
+              "url": "/icons/icon-512.png",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 3464,
+              "headerBytes": 213
+            },
+            {
+              "url": "/index.html",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 2914,
+              "headerBytes": 213
+            },
+            {
+              "url": "/main-W6OFS6IA.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": -221,
+              "headerBytes": 221
+            },
+            {
+              "url": "/manifest.webmanifest",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 570,
+              "headerBytes": 228
+            },
+            {
+              "url": "/ngsw-worker.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": -220,
+              "headerBytes": 220
+            },
+            {
+              "url": "/offline-assets.c711791e2ef1120fbeae8eff2834120eca26f44770b2e3974757a961eb7acd14.json",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 3403,
+              "headerBytes": 220
+            },
+            {
+              "url": "/safety-worker.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 785,
+              "headerBytes": 218
+            },
+            {
+              "url": "/styles-UILMIKYG.css",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": -212,
+              "headerBytes": 212
+            },
+            {
+              "url": "/textures/microdetail/normals.png",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 201699,
+              "headerBytes": 215
+            },
+            {
+              "url": "/textures/terrain/grass.png",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 52347,
+              "headerBytes": 214
+            },
+            {
+              "url": "/textures/terrain/rock.png",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 53712,
+              "headerBytes": 214
+            },
+            {
+              "url": "/textures/terrain/sand.png",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 53176,
+              "headerBytes": 214
+            },
+            {
+              "url": "/textures/terrain/snow.png",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 43242,
+              "headerBytes": 214
+            },
+            {
+              "url": "/textures/terrain/soil.png",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 51216,
+              "headerBytes": 214
+            },
+            {
+              "url": "/textures/water/waves-normal.png",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 35766,
+              "headerBytes": 214
+            },
+            {
+              "url": "/wasm/_framework/System.Collections.Concurrent.nwukkfqf4a.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 17173,
+              "headerBytes": 221
+            },
+            {
+              "url": "/wasm/_framework/System.Collections.gpfcen0ryp.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 9493,
+              "headerBytes": 220
+            },
+            {
+              "url": "/wasm/_framework/System.IO.Pipelines.d9jdqrkwk1.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 5909,
+              "headerBytes": 220
+            },
+            {
+              "url": "/wasm/_framework/System.Linq.3ptssvj85m.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 19733,
+              "headerBytes": 221
+            },
+            {
+              "url": "/wasm/_framework/System.Memory.3ltsukq7uy.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 14101,
+              "headerBytes": 221
+            },
+            {
+              "url": "/wasm/_framework/System.Private.CoreLib.yro1uhz1pt.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 1317141,
+              "headerBytes": 223
+            },
+            {
+              "url": "/wasm/_framework/System.Runtime.InteropServices.JavaScript.ct2oms5v2h.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 40213,
+              "headerBytes": 221
+            },
+            {
+              "url": "/wasm/_framework/System.Text.Encodings.Web.yvyvdhef5x.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 28949,
+              "headerBytes": 221
+            },
+            {
+              "url": "/wasm/_framework/System.Text.Json.hymbt7k5bq.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 232725,
+              "headerBytes": 222
+            },
+            {
+              "url": "/wasm/_framework/System.Text.RegularExpressions.k1h95ig7a0.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 15125,
+              "headerBytes": 221
+            },
+            {
+              "url": "/wasm/_framework/WorldGenerator.Core.5m8a55w31c.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 81685,
+              "headerBytes": 221
+            },
+            {
+              "url": "/wasm/_framework/WorldGenerator.Wasm.vyy6f9wdry.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 147733,
+              "headerBytes": 222
+            },
+            {
+              "url": "/wasm/_framework/dotnet.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 44051,
+              "headerBytes": 220
+            },
+            {
+              "url": "/wasm/_framework/dotnet.native.b69rf9fqzs.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 2876238,
+              "headerBytes": 223
+            },
+            {
+              "url": "/wasm/_framework/dotnet.native.qmlwj21y28.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 215463,
+              "headerBytes": 221
+            },
+            {
+              "url": "/wasm/_framework/dotnet.runtime.5nc8i5dl74.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 198480,
+              "headerBytes": 221
+            },
+            {
+              "url": "/wasm/_framework/icudt_CJK.tjcz0u77k5.dat",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 956416,
+              "headerBytes": 230
+            },
+            {
+              "url": "/wasm/_framework/icudt_EFIGS.tptq2av103.dat",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 550832,
+              "headerBytes": 230
+            },
+            {
+              "url": "/wasm/_framework/icudt_no_CJK.lfu7j35m59.dat",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 1107168,
+              "headerBytes": 231
+            },
+            {
+              "url": "/wasm/world-generator-host.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 2963,
+              "headerBytes": 219
+            },
+            {
+              "url": "/wasm/world-generator-worker.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 1081,
+              "headerBytes": 219
+            },
+            {
+              "url": "/worker-basic.min.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 785,
+              "headerBytes": 218
+            },
+            {
+              "url": "/ngsw.json",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 6529,
+              "headerBytes": 220
+            }
+          ]
+        }
+      },
+      {
+        "repetition": 3,
+        "gotoToReadyMs": 2457.7899430000107,
+        "navigation": {
+          "domContentLoadedMs": 109.5,
+          "loadEventEndMs": 137.80000000074506
+        },
+        "runtime": {
+          "initCount": 1,
+          "initMs": 142.19999999925494,
+          "runtimeMs": 131.19999999925494,
+          "execution": "worker",
+          "protocol": "worker-rpc-v1"
+        },
+        "firstLocal": {
+          "mode": "local",
+          "seed": 42,
+          "computeMs": 807.3,
+          "requestMs": 1185.3,
+          "clickToStatusCompleteMs": 1244.2698170000076,
+          "coreBuildId": "git:ccc0dc072b3a"
+        },
+        "secondLocal": {
+          "mode": "local",
+          "seed": 42,
+          "computeMs": 709.5,
+          "requestMs": 998.6,
+          "clickToStatusCompleteMs": 6978.3347269999795,
+          "coreBuildId": "git:ccc0dc072b3a"
+        },
+        "transfer": {
+          "requests": 48,
+          "bodyBytes": 9475453,
+          "headerBytes": 10527,
+          "wasmBodyBytes": 7882672,
+          "rows": [
+            {
+              "url": "/",
+              "byServiceWorker": false,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 2914,
+              "headerBytes": 213
+            },
+            {
+              "url": "/styles-UILMIKYG.css",
+              "byServiceWorker": false,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 1778,
+              "headerBytes": 212
+            },
+            {
+              "url": "/main-W6OFS6IA.js",
+              "byServiceWorker": false,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 388516,
+              "headerBytes": 221
+            },
+            {
+              "url": "/ngsw-worker.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 0,
+              "headerBytes": 220
+            },
+            {
+              "url": "/ngsw.json",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 6529,
+              "headerBytes": 220
+            },
+            {
+              "url": "/chunk-B4C8-U03.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 106664,
+              "headerBytes": 221
+            },
+            {
+              "url": "/chunk-Kz5ZWc8F.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 5938,
+              "headerBytes": 219
+            },
+            {
+              "url": "/chunk-qbaUJxUx.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 555231,
+              "headerBytes": 221
+            },
+            {
+              "url": "/favicon.ico",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 15086,
+              "headerBytes": 217
+            },
+            {
+              "url": "/icons/icon-192.png",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 1170,
+              "headerBytes": 213
+            },
+            {
+              "url": "/icons/icon-512.png",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 3464,
+              "headerBytes": 213
+            },
+            {
+              "url": "/index.html",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 2914,
+              "headerBytes": 213
+            },
+            {
+              "url": "/main-W6OFS6IA.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": -221,
+              "headerBytes": 221
+            },
+            {
+              "url": "/manifest.webmanifest",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 570,
+              "headerBytes": 228
+            },
+            {
+              "url": "/ngsw-worker.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": -220,
+              "headerBytes": 220
+            },
+            {
+              "url": "/offline-assets.c711791e2ef1120fbeae8eff2834120eca26f44770b2e3974757a961eb7acd14.json",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 3403,
+              "headerBytes": 220
+            },
+            {
+              "url": "/safety-worker.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 785,
+              "headerBytes": 218
+            },
+            {
+              "url": "/styles-UILMIKYG.css",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": -212,
+              "headerBytes": 212
+            },
+            {
+              "url": "/textures/microdetail/normals.png",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 201699,
+              "headerBytes": 215
+            },
+            {
+              "url": "/textures/terrain/grass.png",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 52347,
+              "headerBytes": 214
+            },
+            {
+              "url": "/textures/terrain/rock.png",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 53712,
+              "headerBytes": 214
+            },
+            {
+              "url": "/textures/terrain/sand.png",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 53176,
+              "headerBytes": 214
+            },
+            {
+              "url": "/textures/terrain/snow.png",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 43242,
+              "headerBytes": 214
+            },
+            {
+              "url": "/textures/terrain/soil.png",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 51216,
+              "headerBytes": 214
+            },
+            {
+              "url": "/textures/water/waves-normal.png",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 35766,
+              "headerBytes": 214
+            },
+            {
+              "url": "/wasm/_framework/System.Collections.Concurrent.nwukkfqf4a.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 17173,
+              "headerBytes": 221
+            },
+            {
+              "url": "/wasm/_framework/System.Collections.gpfcen0ryp.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 9493,
+              "headerBytes": 220
+            },
+            {
+              "url": "/wasm/_framework/System.IO.Pipelines.d9jdqrkwk1.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 5909,
+              "headerBytes": 220
+            },
+            {
+              "url": "/wasm/_framework/System.Linq.3ptssvj85m.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 19733,
+              "headerBytes": 221
+            },
+            {
+              "url": "/wasm/_framework/System.Memory.3ltsukq7uy.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 14101,
+              "headerBytes": 221
+            },
+            {
+              "url": "/wasm/_framework/System.Private.CoreLib.yro1uhz1pt.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 1317141,
+              "headerBytes": 223
+            },
+            {
+              "url": "/wasm/_framework/System.Runtime.InteropServices.JavaScript.ct2oms5v2h.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 40213,
+              "headerBytes": 221
+            },
+            {
+              "url": "/wasm/_framework/System.Text.Encodings.Web.yvyvdhef5x.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 28949,
+              "headerBytes": 221
+            },
+            {
+              "url": "/wasm/_framework/System.Text.Json.hymbt7k5bq.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 232725,
+              "headerBytes": 222
+            },
+            {
+              "url": "/wasm/_framework/System.Text.RegularExpressions.k1h95ig7a0.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 15125,
+              "headerBytes": 221
+            },
+            {
+              "url": "/wasm/_framework/WorldGenerator.Core.5m8a55w31c.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 81685,
+              "headerBytes": 221
+            },
+            {
+              "url": "/wasm/_framework/WorldGenerator.Wasm.vyy6f9wdry.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 147733,
+              "headerBytes": 222
+            },
+            {
+              "url": "/wasm/_framework/dotnet.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 44051,
+              "headerBytes": 220
+            },
+            {
+              "url": "/wasm/_framework/dotnet.native.b69rf9fqzs.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 2876238,
+              "headerBytes": 223
+            },
+            {
+              "url": "/wasm/_framework/dotnet.native.qmlwj21y28.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 215463,
+              "headerBytes": 221
+            },
+            {
+              "url": "/wasm/_framework/dotnet.runtime.5nc8i5dl74.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 198480,
+              "headerBytes": 221
+            },
+            {
+              "url": "/wasm/_framework/icudt_CJK.tjcz0u77k5.dat",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 956416,
+              "headerBytes": 230
+            },
+            {
+              "url": "/wasm/_framework/icudt_EFIGS.tptq2av103.dat",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 550832,
+              "headerBytes": 230
+            },
+            {
+              "url": "/wasm/_framework/icudt_no_CJK.lfu7j35m59.dat",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 1107168,
+              "headerBytes": 231
+            },
+            {
+              "url": "/wasm/world-generator-host.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 2963,
+              "headerBytes": 219
+            },
+            {
+              "url": "/wasm/world-generator-worker.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 1081,
+              "headerBytes": 219
+            },
+            {
+              "url": "/worker-basic.min.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 785,
+              "headerBytes": 218
+            },
+            {
+              "url": "/ngsw.json",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 6529,
+              "headerBytes": 220
+            }
+          ]
+        }
+      },
+      {
+        "repetition": 4,
+        "gotoToReadyMs": 2453.820469999977,
+        "navigation": {
+          "domContentLoadedMs": 111.30000000074506,
+          "loadEventEndMs": 137.60000000149012
+        },
+        "runtime": {
+          "initCount": 1,
+          "initMs": 148.30000000074506,
+          "runtimeMs": 137.39999999850988,
+          "execution": "worker",
+          "protocol": "worker-rpc-v1"
+        },
+        "firstLocal": {
+          "mode": "local",
+          "seed": 42,
+          "computeMs": 813.6,
+          "requestMs": 1187.7,
+          "clickToStatusCompleteMs": 1246.3583810000273,
+          "coreBuildId": "git:ccc0dc072b3a"
+        },
+        "secondLocal": {
+          "mode": "local",
+          "seed": 42,
+          "computeMs": 713.3,
+          "requestMs": 995,
+          "clickToStatusCompleteMs": 7018.364593000006,
+          "coreBuildId": "git:ccc0dc072b3a"
+        },
+        "transfer": {
+          "requests": 48,
+          "bodyBytes": 9475453,
+          "headerBytes": 10527,
+          "wasmBodyBytes": 7882672,
+          "rows": [
+            {
+              "url": "/",
+              "byServiceWorker": false,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 2914,
+              "headerBytes": 213
+            },
+            {
+              "url": "/styles-UILMIKYG.css",
+              "byServiceWorker": false,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 1778,
+              "headerBytes": 212
+            },
+            {
+              "url": "/main-W6OFS6IA.js",
+              "byServiceWorker": false,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 388516,
+              "headerBytes": 221
+            },
+            {
+              "url": "/ngsw-worker.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 0,
+              "headerBytes": 220
+            },
+            {
+              "url": "/ngsw.json",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 6529,
+              "headerBytes": 220
+            },
+            {
+              "url": "/chunk-B4C8-U03.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 106664,
+              "headerBytes": 221
+            },
+            {
+              "url": "/chunk-Kz5ZWc8F.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 5938,
+              "headerBytes": 219
+            },
+            {
+              "url": "/chunk-qbaUJxUx.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 555231,
+              "headerBytes": 221
+            },
+            {
+              "url": "/favicon.ico",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 15086,
+              "headerBytes": 217
+            },
+            {
+              "url": "/icons/icon-192.png",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 1170,
+              "headerBytes": 213
+            },
+            {
+              "url": "/icons/icon-512.png",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 3464,
+              "headerBytes": 213
+            },
+            {
+              "url": "/index.html",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 2914,
+              "headerBytes": 213
+            },
+            {
+              "url": "/main-W6OFS6IA.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": -221,
+              "headerBytes": 221
+            },
+            {
+              "url": "/manifest.webmanifest",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 570,
+              "headerBytes": 228
+            },
+            {
+              "url": "/ngsw-worker.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": -220,
+              "headerBytes": 220
+            },
+            {
+              "url": "/offline-assets.c711791e2ef1120fbeae8eff2834120eca26f44770b2e3974757a961eb7acd14.json",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 3403,
+              "headerBytes": 220
+            },
+            {
+              "url": "/safety-worker.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 785,
+              "headerBytes": 218
+            },
+            {
+              "url": "/styles-UILMIKYG.css",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": -212,
+              "headerBytes": 212
+            },
+            {
+              "url": "/textures/microdetail/normals.png",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 201699,
+              "headerBytes": 215
+            },
+            {
+              "url": "/textures/terrain/grass.png",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 52347,
+              "headerBytes": 214
+            },
+            {
+              "url": "/textures/terrain/rock.png",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 53712,
+              "headerBytes": 214
+            },
+            {
+              "url": "/textures/terrain/sand.png",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 53176,
+              "headerBytes": 214
+            },
+            {
+              "url": "/textures/terrain/snow.png",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 43242,
+              "headerBytes": 214
+            },
+            {
+              "url": "/textures/terrain/soil.png",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 51216,
+              "headerBytes": 214
+            },
+            {
+              "url": "/textures/water/waves-normal.png",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 35766,
+              "headerBytes": 214
+            },
+            {
+              "url": "/wasm/_framework/System.Collections.Concurrent.nwukkfqf4a.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 17173,
+              "headerBytes": 221
+            },
+            {
+              "url": "/wasm/_framework/System.Collections.gpfcen0ryp.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 9493,
+              "headerBytes": 220
+            },
+            {
+              "url": "/wasm/_framework/System.IO.Pipelines.d9jdqrkwk1.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 5909,
+              "headerBytes": 220
+            },
+            {
+              "url": "/wasm/_framework/System.Linq.3ptssvj85m.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 19733,
+              "headerBytes": 221
+            },
+            {
+              "url": "/wasm/_framework/System.Memory.3ltsukq7uy.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 14101,
+              "headerBytes": 221
+            },
+            {
+              "url": "/wasm/_framework/System.Private.CoreLib.yro1uhz1pt.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 1317141,
+              "headerBytes": 223
+            },
+            {
+              "url": "/wasm/_framework/System.Runtime.InteropServices.JavaScript.ct2oms5v2h.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 40213,
+              "headerBytes": 221
+            },
+            {
+              "url": "/wasm/_framework/System.Text.Encodings.Web.yvyvdhef5x.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 28949,
+              "headerBytes": 221
+            },
+            {
+              "url": "/wasm/_framework/System.Text.Json.hymbt7k5bq.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 232725,
+              "headerBytes": 222
+            },
+            {
+              "url": "/wasm/_framework/System.Text.RegularExpressions.k1h95ig7a0.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 15125,
+              "headerBytes": 221
+            },
+            {
+              "url": "/wasm/_framework/WorldGenerator.Core.5m8a55w31c.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 81685,
+              "headerBytes": 221
+            },
+            {
+              "url": "/wasm/_framework/WorldGenerator.Wasm.vyy6f9wdry.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 147733,
+              "headerBytes": 222
+            },
+            {
+              "url": "/wasm/_framework/dotnet.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 44051,
+              "headerBytes": 220
+            },
+            {
+              "url": "/wasm/_framework/dotnet.native.b69rf9fqzs.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 2876238,
+              "headerBytes": 223
+            },
+            {
+              "url": "/wasm/_framework/dotnet.native.qmlwj21y28.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 215463,
+              "headerBytes": 221
+            },
+            {
+              "url": "/wasm/_framework/dotnet.runtime.5nc8i5dl74.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 198480,
+              "headerBytes": 221
+            },
+            {
+              "url": "/wasm/_framework/icudt_CJK.tjcz0u77k5.dat",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 956416,
+              "headerBytes": 230
+            },
+            {
+              "url": "/wasm/_framework/icudt_EFIGS.tptq2av103.dat",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 550832,
+              "headerBytes": 230
+            },
+            {
+              "url": "/wasm/_framework/icudt_no_CJK.lfu7j35m59.dat",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 1107168,
+              "headerBytes": 231
+            },
+            {
+              "url": "/wasm/world-generator-host.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 2963,
+              "headerBytes": 219
+            },
+            {
+              "url": "/wasm/world-generator-worker.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 1081,
+              "headerBytes": 219
+            },
+            {
+              "url": "/worker-basic.min.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 785,
+              "headerBytes": 218
+            },
+            {
+              "url": "/ngsw.json",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 6529,
+              "headerBytes": 220
+            }
+          ]
+        }
+      },
+      {
+        "repetition": 5,
+        "gotoToReadyMs": 2446.8052099999913,
+        "navigation": {
+          "domContentLoadedMs": 108.30000000074506,
+          "loadEventEndMs": 134.69999999925494
+        },
+        "runtime": {
+          "initCount": 1,
+          "initMs": 144.09999999776483,
+          "runtimeMs": 133.5,
+          "execution": "worker",
+          "protocol": "worker-rpc-v1"
+        },
+        "firstLocal": {
+          "mode": "local",
+          "seed": 42,
+          "computeMs": 819.9,
+          "requestMs": 1193.3,
+          "clickToStatusCompleteMs": 1252.9112500000047,
+          "coreBuildId": "git:ccc0dc072b3a"
+        },
+        "secondLocal": {
+          "mode": "local",
+          "seed": 42,
+          "computeMs": 714.5,
+          "requestMs": 997.9,
+          "clickToStatusCompleteMs": 7036.964793000021,
+          "coreBuildId": "git:ccc0dc072b3a"
+        },
+        "transfer": {
+          "requests": 48,
+          "bodyBytes": 9475453,
+          "headerBytes": 10527,
+          "wasmBodyBytes": 7882672,
+          "rows": [
+            {
+              "url": "/",
+              "byServiceWorker": false,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 2914,
+              "headerBytes": 213
+            },
+            {
+              "url": "/styles-UILMIKYG.css",
+              "byServiceWorker": false,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 1778,
+              "headerBytes": 212
+            },
+            {
+              "url": "/main-W6OFS6IA.js",
+              "byServiceWorker": false,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 388516,
+              "headerBytes": 221
+            },
+            {
+              "url": "/ngsw-worker.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 0,
+              "headerBytes": 220
+            },
+            {
+              "url": "/ngsw.json",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 6529,
+              "headerBytes": 220
+            },
+            {
+              "url": "/chunk-B4C8-U03.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 106664,
+              "headerBytes": 221
+            },
+            {
+              "url": "/chunk-Kz5ZWc8F.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 5938,
+              "headerBytes": 219
+            },
+            {
+              "url": "/chunk-qbaUJxUx.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 555231,
+              "headerBytes": 221
+            },
+            {
+              "url": "/favicon.ico",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 15086,
+              "headerBytes": 217
+            },
+            {
+              "url": "/icons/icon-192.png",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 1170,
+              "headerBytes": 213
+            },
+            {
+              "url": "/icons/icon-512.png",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 3464,
+              "headerBytes": 213
+            },
+            {
+              "url": "/index.html",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 2914,
+              "headerBytes": 213
+            },
+            {
+              "url": "/main-W6OFS6IA.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": -221,
+              "headerBytes": 221
+            },
+            {
+              "url": "/manifest.webmanifest",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 570,
+              "headerBytes": 228
+            },
+            {
+              "url": "/ngsw-worker.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": -220,
+              "headerBytes": 220
+            },
+            {
+              "url": "/offline-assets.c711791e2ef1120fbeae8eff2834120eca26f44770b2e3974757a961eb7acd14.json",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 3403,
+              "headerBytes": 220
+            },
+            {
+              "url": "/safety-worker.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 785,
+              "headerBytes": 218
+            },
+            {
+              "url": "/styles-UILMIKYG.css",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": -212,
+              "headerBytes": 212
+            },
+            {
+              "url": "/textures/microdetail/normals.png",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 201699,
+              "headerBytes": 215
+            },
+            {
+              "url": "/textures/terrain/grass.png",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 52347,
+              "headerBytes": 214
+            },
+            {
+              "url": "/textures/terrain/rock.png",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 53712,
+              "headerBytes": 214
+            },
+            {
+              "url": "/textures/terrain/sand.png",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 53176,
+              "headerBytes": 214
+            },
+            {
+              "url": "/textures/terrain/snow.png",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 43242,
+              "headerBytes": 214
+            },
+            {
+              "url": "/textures/terrain/soil.png",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 51216,
+              "headerBytes": 214
+            },
+            {
+              "url": "/textures/water/waves-normal.png",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 35766,
+              "headerBytes": 214
+            },
+            {
+              "url": "/wasm/_framework/System.Collections.Concurrent.nwukkfqf4a.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 17173,
+              "headerBytes": 221
+            },
+            {
+              "url": "/wasm/_framework/System.Collections.gpfcen0ryp.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 9493,
+              "headerBytes": 220
+            },
+            {
+              "url": "/wasm/_framework/System.IO.Pipelines.d9jdqrkwk1.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 5909,
+              "headerBytes": 220
+            },
+            {
+              "url": "/wasm/_framework/System.Linq.3ptssvj85m.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 19733,
+              "headerBytes": 221
+            },
+            {
+              "url": "/wasm/_framework/System.Memory.3ltsukq7uy.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 14101,
+              "headerBytes": 221
+            },
+            {
+              "url": "/wasm/_framework/System.Private.CoreLib.yro1uhz1pt.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 1317141,
+              "headerBytes": 223
+            },
+            {
+              "url": "/wasm/_framework/System.Runtime.InteropServices.JavaScript.ct2oms5v2h.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 40213,
+              "headerBytes": 221
+            },
+            {
+              "url": "/wasm/_framework/System.Text.Encodings.Web.yvyvdhef5x.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 28949,
+              "headerBytes": 221
+            },
+            {
+              "url": "/wasm/_framework/System.Text.Json.hymbt7k5bq.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 232725,
+              "headerBytes": 222
+            },
+            {
+              "url": "/wasm/_framework/System.Text.RegularExpressions.k1h95ig7a0.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 15125,
+              "headerBytes": 221
+            },
+            {
+              "url": "/wasm/_framework/WorldGenerator.Core.5m8a55w31c.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 81685,
+              "headerBytes": 221
+            },
+            {
+              "url": "/wasm/_framework/WorldGenerator.Wasm.vyy6f9wdry.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 147733,
+              "headerBytes": 222
+            },
+            {
+              "url": "/wasm/_framework/dotnet.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 44051,
+              "headerBytes": 220
+            },
+            {
+              "url": "/wasm/_framework/dotnet.native.b69rf9fqzs.wasm",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 2876238,
+              "headerBytes": 223
+            },
+            {
+              "url": "/wasm/_framework/dotnet.native.qmlwj21y28.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 215463,
+              "headerBytes": 221
+            },
+            {
+              "url": "/wasm/_framework/dotnet.runtime.5nc8i5dl74.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 198480,
+              "headerBytes": 221
+            },
+            {
+              "url": "/wasm/_framework/icudt_CJK.tjcz0u77k5.dat",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 956416,
+              "headerBytes": 230
+            },
+            {
+              "url": "/wasm/_framework/icudt_EFIGS.tptq2av103.dat",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 550832,
+              "headerBytes": 230
+            },
+            {
+              "url": "/wasm/_framework/icudt_no_CJK.lfu7j35m59.dat",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 1107168,
+              "headerBytes": 231
+            },
+            {
+              "url": "/wasm/world-generator-host.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 2963,
+              "headerBytes": 219
+            },
+            {
+              "url": "/wasm/world-generator-worker.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 1081,
+              "headerBytes": 219
+            },
+            {
+              "url": "/worker-basic.min.js",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 785,
+              "headerBytes": 218
+            },
+            {
+              "url": "/ngsw.json",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 6529,
+              "headerBytes": 220
+            }
+          ]
+        }
+      }
+    ],
+    "C2": [
+      {
+        "repetition": 1,
+        "controlledBeforeGeneration": true,
+        "gotoToReadyMs": 965.6626650000107,
+        "navigation": {
+          "domContentLoadedMs": 119.69999999925494,
+          "loadEventEndMs": 152.10000000149012
+        },
+        "runtime": {
+          "initCount": 1,
+          "initMs": 156.39999999850988,
+          "runtimeMs": 144.90000000223517,
+          "execution": "worker",
+          "protocol": "worker-rpc-v1"
+        },
+        "firstLocal": {
+          "mode": "local",
+          "seed": 42,
+          "computeMs": 820.9,
+          "requestMs": 1201.5,
+          "clickToStatusCompleteMs": 1261.077494999976,
+          "coreBuildId": "git:ccc0dc072b3a"
+        },
+        "secondLocal": {
+          "mode": "local",
+          "seed": 42,
+          "computeMs": 714.2,
+          "requestMs": 999.5,
+          "clickToStatusCompleteMs": 6988.743407000031,
+          "coreBuildId": "git:ccc0dc072b3a"
+        },
+        "transfer": {
+          "requests": 3,
+          "bodyBytes": 19587,
+          "headerBytes": 660,
+          "wasmBodyBytes": 0,
+          "rows": [
+            {
+              "url": "/ngsw.json",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 6529,
+              "headerBytes": 220
+            },
+            {
+              "url": "/ngsw.json",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 6529,
+              "headerBytes": 220
+            },
+            {
+              "url": "/ngsw.json",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 6529,
+              "headerBytes": 220
+            }
+          ]
+        }
+      },
+      {
+        "repetition": 2,
+        "controlledBeforeGeneration": true,
+        "gotoToReadyMs": 962.1275869999663,
+        "navigation": {
+          "domContentLoadedMs": 124.19999999925494,
+          "loadEventEndMs": 150.10000000149012
+        },
+        "runtime": {
+          "initCount": 1,
+          "initMs": 150.09999999776483,
+          "runtimeMs": 137.60000000149012,
+          "execution": "worker",
+          "protocol": "worker-rpc-v1"
+        },
+        "firstLocal": {
+          "mode": "local",
+          "seed": 42,
+          "computeMs": 820.3,
+          "requestMs": 1193.2,
+          "clickToStatusCompleteMs": 1251.9288779999479,
+          "coreBuildId": "git:ccc0dc072b3a"
+        },
+        "secondLocal": {
+          "mode": "local",
+          "seed": 42,
+          "computeMs": 711.4,
+          "requestMs": 1000.3,
+          "clickToStatusCompleteMs": 6957.932391999988,
+          "coreBuildId": "git:ccc0dc072b3a"
+        },
+        "transfer": {
+          "requests": 3,
+          "bodyBytes": 19587,
+          "headerBytes": 660,
+          "wasmBodyBytes": 0,
+          "rows": [
+            {
+              "url": "/ngsw.json",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 6529,
+              "headerBytes": 220
+            },
+            {
+              "url": "/ngsw.json",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 6529,
+              "headerBytes": 220
+            },
+            {
+              "url": "/ngsw.json",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 6529,
+              "headerBytes": 220
+            }
+          ]
+        }
+      },
+      {
+        "repetition": 3,
+        "controlledBeforeGeneration": true,
+        "gotoToReadyMs": 954.4706690000021,
+        "navigation": {
+          "domContentLoadedMs": 120.5,
+          "loadEventEndMs": 145.19999999925494
+        },
+        "runtime": {
+          "initCount": 1,
+          "initMs": 147.09999999776483,
+          "runtimeMs": 134.10000000149012,
+          "execution": "worker",
+          "protocol": "worker-rpc-v1"
+        },
+        "firstLocal": {
+          "mode": "local",
+          "seed": 42,
+          "computeMs": 820.2,
+          "requestMs": 1195.5,
+          "clickToStatusCompleteMs": 1255.720268999983,
+          "coreBuildId": "git:ccc0dc072b3a"
+        },
+        "secondLocal": {
+          "mode": "local",
+          "seed": 42,
+          "computeMs": 720.3,
+          "requestMs": 1003.3,
+          "clickToStatusCompleteMs": 6929.520908000006,
+          "coreBuildId": "git:ccc0dc072b3a"
+        },
+        "transfer": {
+          "requests": 3,
+          "bodyBytes": 19587,
+          "headerBytes": 660,
+          "wasmBodyBytes": 0,
+          "rows": [
+            {
+              "url": "/ngsw.json",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 6529,
+              "headerBytes": 220
+            },
+            {
+              "url": "/ngsw.json",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 6529,
+              "headerBytes": 220
+            },
+            {
+              "url": "/ngsw.json",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 6529,
+              "headerBytes": 220
+            }
+          ]
+        }
+      },
+      {
+        "repetition": 4,
+        "controlledBeforeGeneration": true,
+        "gotoToReadyMs": 962.4401530000032,
+        "navigation": {
+          "domContentLoadedMs": 124.80000000074506,
+          "loadEventEndMs": 151.30000000074506
+        },
+        "runtime": {
+          "initCount": 1,
+          "initMs": 142.89999999850988,
+          "runtimeMs": 129.5,
+          "execution": "worker",
+          "protocol": "worker-rpc-v1"
+        },
+        "firstLocal": {
+          "mode": "local",
+          "seed": 42,
+          "computeMs": 821.1,
+          "requestMs": 1199.1,
+          "clickToStatusCompleteMs": 1258.237594999955,
+          "coreBuildId": "git:ccc0dc072b3a"
+        },
+        "secondLocal": {
+          "mode": "local",
+          "seed": 42,
+          "computeMs": 714.6,
+          "requestMs": 1000.9,
+          "clickToStatusCompleteMs": 7027.238255999982,
+          "coreBuildId": "git:ccc0dc072b3a"
+        },
+        "transfer": {
+          "requests": 3,
+          "bodyBytes": 19587,
+          "headerBytes": 660,
+          "wasmBodyBytes": 0,
+          "rows": [
+            {
+              "url": "/ngsw.json",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 6529,
+              "headerBytes": 220
+            },
+            {
+              "url": "/ngsw.json",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 6529,
+              "headerBytes": 220
+            },
+            {
+              "url": "/ngsw.json",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 6529,
+              "headerBytes": 220
+            }
+          ]
+        }
+      },
+      {
+        "repetition": 5,
+        "controlledBeforeGeneration": true,
+        "gotoToReadyMs": 954.8163219999988,
+        "navigation": {
+          "domContentLoadedMs": 120.80000000074506,
+          "loadEventEndMs": 146.10000000149012
+        },
+        "runtime": {
+          "initCount": 1,
+          "initMs": 158.19999999925494,
+          "runtimeMs": 141.69999999925494,
+          "execution": "worker",
+          "protocol": "worker-rpc-v1"
+        },
+        "firstLocal": {
+          "mode": "local",
+          "seed": 42,
+          "computeMs": 819.1,
+          "requestMs": 1191.6,
+          "clickToStatusCompleteMs": 1251.17268399999,
+          "coreBuildId": "git:ccc0dc072b3a"
+        },
+        "secondLocal": {
+          "mode": "local",
+          "seed": 42,
+          "computeMs": 718.4,
+          "requestMs": 1008.5,
+          "clickToStatusCompleteMs": 6980.957258000039,
+          "coreBuildId": "git:ccc0dc072b3a"
+        },
+        "transfer": {
+          "requests": 3,
+          "bodyBytes": 19587,
+          "headerBytes": 660,
+          "wasmBodyBytes": 0,
+          "rows": [
+            {
+              "url": "/ngsw.json",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 6529,
+              "headerBytes": 220
+            },
+            {
+              "url": "/ngsw.json",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 6529,
+              "headerBytes": 220
+            },
+            {
+              "url": "/ngsw.json",
+              "byServiceWorker": true,
+              "status": 200,
+              "encoding": null,
+              "bodyBytes": 6529,
+              "headerBytes": 220
+            }
+          ]
+        }
+      }
+    ],
+    "C3": [
+      {
+        "repetition": 1,
+        "processStartToReadyMs": 358.81162299995776,
+        "firstRemote": {
+          "mode": "remote",
+          "seed": 42,
+          "computeMs": 178.2,
+          "requestMs": 359.5,
+          "clickToStatusCompleteMs": 6002.394779000082,
+          "coreBuildId": "git:ccc0dc072b3a"
+        },
+        "secondRemote": {
+          "mode": "remote",
+          "seed": 42,
+          "computeMs": 98.68,
+          "requestMs": 183.2,
+          "clickToStatusCompleteMs": 5880.505304999999,
+          "coreBuildId": "git:ccc0dc072b3a"
+        }
+      },
+      {
+        "repetition": 2,
+        "processStartToReadyMs": 423.66278300003614,
+        "firstRemote": {
+          "mode": "remote",
+          "seed": 42,
+          "computeMs": 174.44,
+          "requestMs": 349.1,
+          "clickToStatusCompleteMs": 6358.766837999923,
+          "coreBuildId": "git:ccc0dc072b3a"
+        },
+        "secondRemote": {
+          "mode": "remote",
+          "seed": 42,
+          "computeMs": 96.42,
+          "requestMs": 168.7,
+          "clickToStatusCompleteMs": 5800.5633500000695,
+          "coreBuildId": "git:ccc0dc072b3a"
+        }
+      },
+      {
+        "repetition": 3,
+        "processStartToReadyMs": 407.239031999954,
+        "firstRemote": {
+          "mode": "remote",
+          "seed": 42,
+          "computeMs": 173.3,
+          "requestMs": 351,
+          "clickToStatusCompleteMs": 6337.919469999964,
+          "coreBuildId": "git:ccc0dc072b3a"
+        },
+        "secondRemote": {
+          "mode": "remote",
+          "seed": 42,
+          "computeMs": 97.11,
+          "requestMs": 178.5,
+          "clickToStatusCompleteMs": 5853.458790000062,
+          "coreBuildId": "git:ccc0dc072b3a"
+        }
+      },
+      {
+        "repetition": 4,
+        "processStartToReadyMs": 423.0162710000295,
+        "firstRemote": {
+          "mode": "remote",
+          "seed": 42,
+          "computeMs": 173.56,
+          "requestMs": 350.1,
+          "clickToStatusCompleteMs": 6362.812833999982,
+          "coreBuildId": "git:ccc0dc072b3a"
+        },
+        "secondRemote": {
+          "mode": "remote",
+          "seed": 42,
+          "computeMs": 96.79,
+          "requestMs": 177,
+          "clickToStatusCompleteMs": 5852.153310999973,
+          "coreBuildId": "git:ccc0dc072b3a"
+        }
+      },
+      {
+        "repetition": 5,
+        "processStartToReadyMs": 444.83802900009323,
+        "firstRemote": {
+          "mode": "remote",
+          "seed": 42,
+          "computeMs": 172.96,
+          "requestMs": 365.6,
+          "clickToStatusCompleteMs": 6348.194626000011,
+          "coreBuildId": "git:ccc0dc072b3a"
+        },
+        "secondRemote": {
+          "mode": "remote",
+          "seed": 42,
+          "computeMs": 96.77,
+          "requestMs": 167.7,
+          "clickToStatusCompleteMs": 5820.623863999965,
+          "coreBuildId": "git:ccc0dc072b3a"
+        }
+      }
+    ]
+  },
+  "request": {
+    "width": 128,
+    "height": 128,
+    "iterations": 32,
+    "seed": 42
+  },
+  "apiStartupMs": 305.779992,
+  "browser": "157.0.8103.38"
+}

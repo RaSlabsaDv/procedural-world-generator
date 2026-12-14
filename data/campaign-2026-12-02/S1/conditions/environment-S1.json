@@ -1,0 +1,252 @@
+{
+  "sessionId": "S1",
+  "recordedUtc": "2026-12-02T13:08:06.669Z",
+  "planFile": "plans/main-S1.json",
+  "plan": {
+    "sessionId": "S1",
+    "pairs": 20,
+    "cooldownSeconds": 30,
+    "note": "Frozen 2026-12-02 from pilot. S128 (128x128, 32 it) is the shared point of the size and iteration axes.",
+    "series": [
+      {
+        "caseId": "S64",
+        "width": 64,
+        "height": 64,
+        "iterations": 32,
+        "seed": 42,
+        "network": "N0"
+      },
+      {
+        "caseId": "S128",
+        "width": 128,
+        "height": 128,
+        "iterations": 32,
+        "seed": 42,
+        "network": "N0"
+      },
+      {
+        "caseId": "S256",
+        "width": 256,
+        "height": 256,
+        "iterations": 32,
+        "seed": 42,
+        "network": "N0"
+      },
+      {
+        "caseId": "S512",
+        "width": 512,
+        "height": 512,
+        "iterations": 32,
+        "seed": 42,
+        "network": "N0"
+      },
+      {
+        "caseId": "I0",
+        "width": 128,
+        "height": 128,
+        "iterations": 0,
+        "seed": 42,
+        "network": "N0"
+      },
+      {
+        "caseId": "I64",
+        "width": 128,
+        "height": 128,
+        "iterations": 64,
+        "seed": 42,
+        "network": "N0"
+      },
+      {
+        "caseId": "S64",
+        "width": 64,
+        "height": 64,
+        "iterations": 32,
+        "seed": 42,
+        "network": "N1"
+      },
+      {
+        "caseId": "S128",
+        "width": 128,
+        "height": 128,
+        "iterations": 32,
+        "seed": 42,
+        "network": "N1"
+      },
+      {
+        "caseId": "S256",
+        "width": 256,
+        "height": 256,
+        "iterations": 32,
+        "seed": 42,
+        "network": "N1"
+      },
+      {
+        "caseId": "S512",
+        "width": 512,
+        "height": 512,
+        "iterations": 32,
+        "seed": 42,
+        "network": "N1"
+      },
+      {
+        "caseId": "I0",
+        "width": 128,
+        "height": 128,
+        "iterations": 0,
+        "seed": 42,
+        "network": "N1"
+      },
+      {
+        "caseId": "I64",
+        "width": 128,
+        "height": 128,
+        "iterations": 64,
+        "seed": 42,
+        "network": "N1"
+      },
+      {
+        "caseId": "I64",
+        "width": 128,
+        "height": 128,
+        "iterations": 64,
+        "seed": -778,
+        "network": "N1"
+      },
+      {
+        "caseId": "I0",
+        "width": 128,
+        "height": 128,
+        "iterations": 0,
+        "seed": -778,
+        "network": "N1"
+      },
+      {
+        "caseId": "S512",
+        "width": 512,
+        "height": 512,
+        "iterations": 32,
+        "seed": -778,
+        "network": "N1"
+      },
+      {
+        "caseId": "S256",
+        "width": 256,
+        "height": 256,
+        "iterations": 32,
+        "seed": -778,
+        "network": "N1"
+      },
+      {
+        "caseId": "S128",
+        "width": 128,
+        "height": 128,
+        "iterations": 32,
+        "seed": -778,
+        "network": "N1"
+      },
+      {
+        "caseId": "S64",
+        "width": 64,
+        "height": 64,
+        "iterations": 32,
+        "seed": -778,
+        "network": "N1"
+      },
+      {
+        "caseId": "I64",
+        "width": 128,
+        "height": 128,
+        "iterations": 64,
+        "seed": -778,
+        "network": "N0"
+      },
+      {
+        "caseId": "I0",
+        "width": 128,
+        "height": 128,
+        "iterations": 0,
+        "seed": -778,
+        "network": "N0"
+      },
+      {
+        "caseId": "S512",
+        "width": 512,
+        "height": 512,
+        "iterations": 32,
+        "seed": -778,
+        "network": "N0"
+      },
+      {
+        "caseId": "S256",
+        "width": 256,
+        "height": 256,
+        "iterations": 32,
+        "seed": -778,
+        "network": "N0"
+      },
+      {
+        "caseId": "S128",
+        "width": 128,
+        "height": 128,
+        "iterations": 32,
+        "seed": -778,
+        "network": "N0"
+      },
+      {
+        "caseId": "S64",
+        "width": 64,
+        "height": 64,
+        "iterations": 32,
+        "seed": -778,
+        "network": "N0"
+      }
+    ]
+  },
+  "networks": {
+    "N0": {
+      "latency": 0,
+      "downloadThroughput": -1,
+      "uploadThroughput": -1
+    },
+    "N1": {
+      "latency": 100,
+      "downloadThroughput": 1250000,
+      "uploadThroughput": 250000
+    },
+    "N2": {
+      "latency": 250,
+      "downloadThroughput": 250000,
+      "uploadThroughput": 62500
+    }
+  },
+  "networkTool": "Chrome DevTools Protocol Network.emulateNetworkConditions on page and service-worker targets",
+  "client": {
+    "cpu": "AMD Ryzen 5 5500H with Radeon Graphics",
+    "logicalCores": 8,
+    "totalMemoryBytes": 16082280448,
+    "os": "Linux 6.18.62",
+    "browser": "157.0.8103.38",
+    "headless": true,
+    "node": "v24.22.2"
+  },
+  "server": {
+    "url": "http://127.0.0.1:8080",
+    "topology": "same machine (loopback)"
+  },
+  "toolchain": {
+    "dotnet": "10.0.403",
+    "workloads": "Workload version: 10.0.403\n\nInstalled Workload Id      Manifest Version       Installation Source\n---------------------------------------------------------------------\nwasm-tools                 10.0.114/10.0.100      SDK 10.0.400       \n\nUse `dotnet workload search` to find additional workloads to install."
+  },
+  "git": {
+    "head": "ccc0dc072b3a640886236d7f1a41435440dd37f2",
+    "status": ""
+  },
+  "power": {
+    "supplies": {
+      "ACAD": "1",
+      "BAT1": "Full"
+    },
+    "governor": "performance",
+    "platformProfile": "performance"
+  }
+}
